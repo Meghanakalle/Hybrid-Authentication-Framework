@@ -1,13 +1,4 @@
-
-# Images
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.bmp
-*.webp
-
-# Face and hand gesture datasets
+# Dataset folders
 dataset/
 datasets/
 data/
@@ -16,53 +7,35 @@ hand_dataset/
 Face_Dataset/
 Hand_Dataset/
 
-# Trained models
-*.pth
-*.pt
-*.h5
-*.pkl
-*.joblib
-*.onnx
-
-# Python temporary files
-__pycache__/
-*.pyc
+# Image files
+*.png
+*.jpg
+*.jpeg
+*.jpe
+*.gif
+*.bmp
+*.webp
+*.tiff
 
 # Virtual environments
-venv/
 .venv/
+venv/
 env/
+.facenet_venv/
 
-# IDE files
-.vscode/
-.idea/
+# Python cache
+__pycache__/
+*.pyc
 
 # Private configuration
 .env
 .env.*
 
-# Logs and generated results
-*.log
-outputs/
-results/
-runs/
+# Backup files
+*.bak
 
-# System files
+# IDE and system files
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
-
-# FaceNet virtual environment
-.facenet_venv/
-
-# Model directories
-models/
-
-.facenet_venv/
-.venv/
-datasets/
-models/
-
-# Generated reports and audit files
-reports/
-resuts/ 
-*.bak
