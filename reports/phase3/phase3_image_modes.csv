@@ -1,0 +1,4 @@
+dataset,mode,count
+HandNavigation,RGB,21596
+LFW,RGB,13233
+VGGFace2,RGB,197693

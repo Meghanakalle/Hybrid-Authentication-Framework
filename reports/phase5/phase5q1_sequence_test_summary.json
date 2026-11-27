@@ -1,0 +1,19 @@
+{
+    "phase": "5Q.1",
+    "gesture": "wave",
+    "num_sequences": 5,
+    "frames_per_sequence": 30,
+    "total_frames_target": 150,
+    "successful_sequences": 5,
+    "total_frames_saved": 150,
+    "roi": {
+        "x1": 0.15,
+        "x2": 0.85,
+        "y1": 0.1,
+        "y2": 0.9
+    },
+    "image_width": 640,
+    "image_height": 480,
+    "jpeg_quality": 95,
+    "frame_interval_seconds": 0.08
+}

@@ -1,0 +1,19 @@
+{
+    "phase": "Phase 3F",
+    "title": "Gesture Model Validation",
+    "status": "SUCCESS",
+    "model": "EfficientNet-B0",
+    "checkpoint": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\models\\gesture\\efficientnet_b0_gesture_best.pth",
+    "test_images_evaluated": 90,
+    "accuracy": 1.0,
+    "accuracy_percent": 100.0,
+    "average_confidence": 0.9991572545634375,
+    "average_confidence_percent": 99.91572545634375,
+    "correct_predictions": 90,
+    "incorrect_predictions": 0,
+    "raw_dataset_modified": false,
+    "clean_dataset_modified": false,
+    "retraining_performed": false,
+    "validation_csv": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\results\\gesture\\phase3f_gesture_validation.csv",
+    "validation_json": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\results\\gesture\\phase3f_gesture_validation_summary.json"
+}

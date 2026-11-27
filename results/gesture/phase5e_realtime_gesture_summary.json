@@ -1,0 +1,16 @@
+{
+    "phase": "5E",
+    "test_seconds": 10,
+    "frames_captured": 145,
+    "failed_frame_reads": 0,
+    "predictions_generated": 145,
+    "elapsed_seconds": 10.357627391815186,
+    "average_fps": 13.999345073426955,
+    "average_confidence_percent": 15.882314109596713,
+    "prediction_distribution": {
+        "forward": 77,
+        "anticlockwise": 41,
+        "left": 23,
+        "backward": 4
+    }
+}

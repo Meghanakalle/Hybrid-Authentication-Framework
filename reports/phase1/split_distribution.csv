@@ -1,0 +1,9 @@
+dataset,split,image_count
+HandNavigation,Test,2700
+HandNavigation,Train,18000
+HandNavigation,Validation,900
+LFW,Unknown,13233
+VGGFace2,Train,176398
+VGGFace2,Validation,21295
+custom_faces,Unknown,40
+custom_gestures,Unknown,40

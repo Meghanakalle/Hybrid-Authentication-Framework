@@ -1,0 +1,484 @@
+{
+  "phase": "5Q.5",
+  "description": "Sequence-level temporal train/validation/test split",
+  "source": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\datasets\\raw\\webcam_gesture_sequences",
+  "output": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\datasets\\clean\\webcam_gesture_sequences_split",
+  "frames_per_sequence": 30,
+  "sequences_per_gesture": 30,
+  "split_policy": {
+    "train_sequences_per_gesture": 21,
+    "validation_sequences_per_gesture": 4,
+    "test_sequences_per_gesture": 5
+  },
+  "gestures": {
+    "anticlockwise": {
+      "train": {
+        "sequences": 21,
+        "frames": 630,
+        "sequence_names": [
+          "sequence_001",
+          "sequence_002",
+          "sequence_003",
+          "sequence_004",
+          "sequence_005",
+          "sequence_006",
+          "sequence_007",
+          "sequence_008",
+          "sequence_009",
+          "sequence_010",
+          "sequence_011",
+          "sequence_012",
+          "sequence_013",
+          "sequence_014",
+          "sequence_015",
+          "sequence_016",
+          "sequence_017",
+          "sequence_018",
+          "sequence_019",
+          "sequence_020",
+          "sequence_021"
+        ]
+      },
+      "val": {
+        "sequences": 4,
+        "frames": 120,
+        "sequence_names": [
+          "sequence_022",
+          "sequence_023",
+          "sequence_024",
+          "sequence_025"
+        ]
+      },
+      "test": {
+        "sequences": 5,
+        "frames": 150,
+        "sequence_names": [
+          "sequence_026",
+          "sequence_027",
+          "sequence_028",
+          "sequence_029",
+          "sequence_030"
+        ]
+      }
+    },
+    "backward": {
+      "train": {
+        "sequences": 21,
+        "frames": 630,
+        "sequence_names": [
+          "sequence_001",
+          "sequence_002",
+          "sequence_003",
+          "sequence_004",
+          "sequence_005",
+          "sequence_006",
+          "sequence_007",
+          "sequence_008",
+          "sequence_009",
+          "sequence_010",
+          "sequence_011",
+          "sequence_012",
+          "sequence_013",
+          "sequence_014",
+          "sequence_015",
+          "sequence_016",
+          "sequence_017",
+          "sequence_018",
+          "sequence_019",
+          "sequence_020",
+          "sequence_021"
+        ]
+      },
+      "val": {
+        "sequences": 4,
+        "frames": 120,
+        "sequence_names": [
+          "sequence_022",
+          "sequence_023",
+          "sequence_024",
+          "sequence_025"
+        ]
+      },
+      "test": {
+        "sequences": 5,
+        "frames": 150,
+        "sequence_names": [
+          "sequence_026",
+          "sequence_027",
+          "sequence_028",
+          "sequence_029",
+          "sequence_030"
+        ]
+      }
+    },
+    "clockwise": {
+      "train": {
+        "sequences": 21,
+        "frames": 630,
+        "sequence_names": [
+          "sequence_001",
+          "sequence_002",
+          "sequence_003",
+          "sequence_004",
+          "sequence_005",
+          "sequence_006",
+          "sequence_007",
+          "sequence_008",
+          "sequence_009",
+          "sequence_010",
+          "sequence_011",
+          "sequence_012",
+          "sequence_013",
+          "sequence_014",
+          "sequence_015",
+          "sequence_016",
+          "sequence_017",
+          "sequence_018",
+          "sequence_019",
+          "sequence_020",
+          "sequence_021"
+        ]
+      },
+      "val": {
+        "sequences": 4,
+        "frames": 120,
+        "sequence_names": [
+          "sequence_022",
+          "sequence_023",
+          "sequence_024",
+          "sequence_025"
+        ]
+      },
+      "test": {
+        "sequences": 5,
+        "frames": 150,
+        "sequence_names": [
+          "sequence_026",
+          "sequence_027",
+          "sequence_028",
+          "sequence_029",
+          "sequence_030"
+        ]
+      }
+    },
+    "down": {
+      "train": {
+        "sequences": 21,
+        "frames": 630,
+        "sequence_names": [
+          "sequence_001",
+          "sequence_002",
+          "sequence_003",
+          "sequence_004",
+          "sequence_005",
+          "sequence_006",
+          "sequence_007",
+          "sequence_008",
+          "sequence_009",
+          "sequence_010",
+          "sequence_011",
+          "sequence_012",
+          "sequence_013",
+          "sequence_014",
+          "sequence_015",
+          "sequence_016",
+          "sequence_017",
+          "sequence_018",
+          "sequence_019",
+          "sequence_020",
+          "sequence_021"
+        ]
+      },
+      "val": {
+        "sequences": 4,
+        "frames": 120,
+        "sequence_names": [
+          "sequence_022",
+          "sequence_023",
+          "sequence_024",
+          "sequence_025"
+        ]
+      },
+      "test": {
+        "sequences": 5,
+        "frames": 150,
+        "sequence_names": [
+          "sequence_026",
+          "sequence_027",
+          "sequence_028",
+          "sequence_029",
+          "sequence_030"
+        ]
+      }
+    },
+    "forward": {
+      "train": {
+        "sequences": 21,
+        "frames": 630,
+        "sequence_names": [
+          "sequence_001",
+          "sequence_002",
+          "sequence_003",
+          "sequence_004",
+          "sequence_005",
+          "sequence_006",
+          "sequence_007",
+          "sequence_008",
+          "sequence_009",
+          "sequence_010",
+          "sequence_011",
+          "sequence_012",
+          "sequence_013",
+          "sequence_014",
+          "sequence_015",
+          "sequence_016",
+          "sequence_017",
+          "sequence_018",
+          "sequence_019",
+          "sequence_020",
+          "sequence_021"
+        ]
+      },
+      "val": {
+        "sequences": 4,
+        "frames": 120,
+        "sequence_names": [
+          "sequence_022",
+          "sequence_023",
+          "sequence_024",
+          "sequence_025"
+        ]
+      },
+      "test": {
+        "sequences": 5,
+        "frames": 150,
+        "sequence_names": [
+          "sequence_026",
+          "sequence_027",
+          "sequence_028",
+          "sequence_029",
+          "sequence_030"
+        ]
+      }
+    },
+    "left": {
+      "train": {
+        "sequences": 21,
+        "frames": 630,
+        "sequence_names": [
+          "sequence_001",
+          "sequence_002",
+          "sequence_003",
+          "sequence_004",
+          "sequence_005",
+          "sequence_006",
+          "sequence_007",
+          "sequence_008",
+          "sequence_009",
+          "sequence_010",
+          "sequence_011",
+          "sequence_012",
+          "sequence_013",
+          "sequence_014",
+          "sequence_015",
+          "sequence_016",
+          "sequence_017",
+          "sequence_018",
+          "sequence_019",
+          "sequence_020",
+          "sequence_021"
+        ]
+      },
+      "val": {
+        "sequences": 4,
+        "frames": 120,
+        "sequence_names": [
+          "sequence_022",
+          "sequence_023",
+          "sequence_024",
+          "sequence_025"
+        ]
+      },
+      "test": {
+        "sequences": 5,
+        "frames": 150,
+        "sequence_names": [
+          "sequence_026",
+          "sequence_027",
+          "sequence_028",
+          "sequence_029",
+          "sequence_030"
+        ]
+      }
+    },
+    "right": {
+      "train": {
+        "sequences": 21,
+        "frames": 630,
+        "sequence_names": [
+          "sequence_001",
+          "sequence_002",
+          "sequence_003",
+          "sequence_004",
+          "sequence_005",
+          "sequence_006",
+          "sequence_007",
+          "sequence_008",
+          "sequence_009",
+          "sequence_010",
+          "sequence_011",
+          "sequence_012",
+          "sequence_013",
+          "sequence_014",
+          "sequence_015",
+          "sequence_016",
+          "sequence_017",
+          "sequence_018",
+          "sequence_019",
+          "sequence_020",
+          "sequence_021"
+        ]
+      },
+      "val": {
+        "sequences": 4,
+        "frames": 120,
+        "sequence_names": [
+          "sequence_022",
+          "sequence_023",
+          "sequence_024",
+          "sequence_025"
+        ]
+      },
+      "test": {
+        "sequences": 5,
+        "frames": 150,
+        "sequence_names": [
+          "sequence_026",
+          "sequence_027",
+          "sequence_028",
+          "sequence_029",
+          "sequence_030"
+        ]
+      }
+    },
+    "up": {
+      "train": {
+        "sequences": 21,
+        "frames": 630,
+        "sequence_names": [
+          "sequence_001",
+          "sequence_002",
+          "sequence_003",
+          "sequence_004",
+          "sequence_005",
+          "sequence_006",
+          "sequence_007",
+          "sequence_008",
+          "sequence_009",
+          "sequence_010",
+          "sequence_011",
+          "sequence_012",
+          "sequence_013",
+          "sequence_014",
+          "sequence_015",
+          "sequence_016",
+          "sequence_017",
+          "sequence_018",
+          "sequence_019",
+          "sequence_020",
+          "sequence_021"
+        ]
+      },
+      "val": {
+        "sequences": 4,
+        "frames": 120,
+        "sequence_names": [
+          "sequence_022",
+          "sequence_023",
+          "sequence_024",
+          "sequence_025"
+        ]
+      },
+      "test": {
+        "sequences": 5,
+        "frames": 150,
+        "sequence_names": [
+          "sequence_026",
+          "sequence_027",
+          "sequence_028",
+          "sequence_029",
+          "sequence_030"
+        ]
+      }
+    },
+    "wave": {
+      "train": {
+        "sequences": 21,
+        "frames": 630,
+        "sequence_names": [
+          "sequence_001",
+          "sequence_002",
+          "sequence_003",
+          "sequence_004",
+          "sequence_005",
+          "sequence_006",
+          "sequence_007",
+          "sequence_008",
+          "sequence_009",
+          "sequence_010",
+          "sequence_011",
+          "sequence_012",
+          "sequence_013",
+          "sequence_014",
+          "sequence_015",
+          "sequence_016",
+          "sequence_017",
+          "sequence_018",
+          "sequence_019",
+          "sequence_020",
+          "sequence_021"
+        ]
+      },
+      "val": {
+        "sequences": 4,
+        "frames": 120,
+        "sequence_names": [
+          "sequence_022",
+          "sequence_023",
+          "sequence_024",
+          "sequence_025"
+        ]
+      },
+      "test": {
+        "sequences": 5,
+        "frames": 150,
+        "sequence_names": [
+          "sequence_026",
+          "sequence_027",
+          "sequence_028",
+          "sequence_029",
+          "sequence_030"
+        ]
+      }
+    }
+  },
+  "totals": {
+    "train_sequences": 189,
+    "validation_sequences": 36,
+    "test_sequences": 45,
+    "train_frames": 5670,
+    "validation_frames": 1080,
+    "test_frames": 1350
+  },
+  "checks": {
+    "train_sequences": true,
+    "validation_sequences": true,
+    "test_sequences": true,
+    "train_frames": true,
+    "validation_frames": true,
+    "test_frames": true,
+    "total_sequences": true,
+    "total_frames": true
+  },
+  "overall_result": "PASS"
+}

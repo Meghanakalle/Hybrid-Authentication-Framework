@@ -1,0 +1,23 @@
+{
+  "phase": "4C",
+  "description": "Face embedding generation using MTCNN + FaceNet InceptionResnetV1",
+  "dataset": "datasets\\clean\\custom_faces",
+  "registered_users": [
+    "Dakshu",
+    "Hasini",
+    "Meghana",
+    "Raziya"
+  ],
+  "total_images": 40,
+  "successful_embeddings": 40,
+  "failed_embeddings": 0,
+  "embedding_dimension": 512,
+  "embedding_model": "InceptionResnetV1",
+  "pretrained_dataset": "VGGFace2",
+  "face_detector": "MTCNN",
+  "device": "cpu",
+  "embedding_file": "results\\face\\face_embeddings.npy",
+  "metadata_file": "results\\face\\face_embedding_metadata.csv",
+  "elapsed_seconds": 10.977240324020386,
+  "raw_dataset_modified": false
+}

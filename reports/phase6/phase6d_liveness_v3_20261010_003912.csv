@@ -1,0 +1,10 @@
+timestamp,attempt,direction,baseline_samples,turn_delta,direction_correct,returned_to_center,passed,reason
+2026-10-10T00:40:11,1,LEFT,stable,0.682461,True,True,True,correct_direction_and_return
+2026-10-10T00:40:18,2,RIGHT,stable,-0.558053,True,True,True,correct_direction_and_return
+2026-10-10T00:40:26,3,LEFT,stable,1.058162,True,True,True,correct_direction_and_return
+2026-10-10T00:40:33,4,RIGHT,stable,-0.633311,True,True,True,correct_direction_and_return
+2026-10-10T00:40:39,5,RIGHT,stable,0.727873,False,False,False,wrong_direction
+2026-10-10T00:40:46,6,RIGHT,stable,-0.591590,True,True,True,correct_direction_and_return
+2026-10-10T00:40:53,7,LEFT,stable,1.269234,True,True,True,correct_direction_and_return
+2026-10-10T00:41:02,8,LEFT,stable,0.889625,True,True,True,correct_direction_and_return
+2026-10-10T00:41:08,9,RIGHT,stable,-0.550079,True,True,True,correct_direction_and_return

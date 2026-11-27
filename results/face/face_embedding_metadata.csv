@@ -1,0 +1,41 @@
+identity,file,status,embedding_index,embedding_dimension,embedding_norm,sha256
+Dakshu,datasets\clean\custom_faces\Dakshu\15° left.jpg,SUCCESS,0,512,1.0000001192092896,58b62bc7475bac3db5b823655ddcd43539c02890249551451a6716fc8ec7e9e5
+Dakshu,datasets\clean\custom_faces\Dakshu\15° right.jpg,SUCCESS,1,512,1.0,290653472cd206f2f20003517d3a576b453d88757f2d65ac2b27f1a28837450c
+Dakshu,datasets\clean\custom_faces\Dakshu\30° left.jpg,SUCCESS,2,512,1.0,354bdb97b1ab0f135e6ba1da73af113b01b689248d32c152bd5aac42e657a724
+Dakshu,datasets\clean\custom_faces\Dakshu\30° right.jpg,SUCCESS,3,512,1.0,818c8f00dbe1ed34f5c45aeda688a6eb50102ddaf669ed35e91a026582fec964
+Dakshu,datasets\clean\custom_faces\Dakshu\45° left.jpg,SUCCESS,4,512,0.9999999403953552,01d4b2ab464eda6706fdd3dede0315de0973347d5589ffbfc4d9711a1ad3887e
+Dakshu,datasets\clean\custom_faces\Dakshu\45° right.jpg,SUCCESS,5,512,1.0,baeab092f5e2c1f44b672a7e2dc9f4728ffd606bb76c6bbe0cfdac25aa3850e0
+Dakshu,datasets\clean\custom_faces\Dakshu\front.jpg,SUCCESS,6,512,1.0000001192092896,98b2052d9ec95a3c0e91cb1bd7a2bd75e045dada740e7e354e6732baacf6014b
+Dakshu,datasets\clean\custom_faces\Dakshu\neutral.jpg,SUCCESS,7,512,1.0,d87b8b6d4107ffc3cf4a18c873be951ffe1cf681b1b7be5a5c12011252643983
+Dakshu,datasets\clean\custom_faces\Dakshu\slight downward.jpg,SUCCESS,8,512,1.0,4e0bd4f096152504fbf73589c41b72f987c8498c17c37e1296404edf412c6fbb
+Dakshu,datasets\clean\custom_faces\Dakshu\slight left.jpg,SUCCESS,9,512,1.0,51659c83db5e5b131f0d3374ce79aa2f9162ddc99b559fab9c56a697fc9fd89a
+Dakshu,datasets\clean\custom_faces\Dakshu\slight right.jpg,SUCCESS,10,512,1.0,1703281c2698ff800ff7741da243fc4d7d6ccdbe9151c754e567f657b60dc66d
+Dakshu,datasets\clean\custom_faces\Dakshu\slight upward.jpg,SUCCESS,11,512,1.0,d9ead7a327ba68ab39e264ad9dce9ff54f813b6a2b6c6e6cf0b2155a93c3e89c
+Hasini,datasets\clean\custom_faces\Hasini\15_left.jpg,SUCCESS,12,512,1.0,8c337569f9ba00a13cae9b23f032102eec2611f912969459a25837dc06d56ad3
+Hasini,datasets\clean\custom_faces\Hasini\15_right.jpg,SUCCESS,13,512,1.0,af2bb0bf9ffa6cef4485d92b2bfdb3683a311d597fedaad1049bf4574034273e
+Hasini,datasets\clean\custom_faces\Hasini\30_left.jpg,SUCCESS,14,512,1.0,03c09ec26a9f5ebe137044471102f09aae40a497800160717a630b17149c1046
+Hasini,datasets\clean\custom_faces\Hasini\30_right.jpg,SUCCESS,15,512,1.0,34a4e14a84ac138e09af9d4238bcb3612d5ea729becf8267a1058fd27cc62680
+Hasini,datasets\clean\custom_faces\Hasini\45_left.jpg,SUCCESS,16,512,1.0,f9ece81465fff4b0a84a2e2179e7fc7f3d8484ac6bf0c41b85d2f1dc41d405c5
+Hasini,datasets\clean\custom_faces\Hasini\45_right.jpg,SUCCESS,17,512,1.0,57759bfd7fdcd842583745548ba383aa8872bc79094a87a814b212bada8a9566
+Hasini,datasets\clean\custom_faces\Hasini\front.jpg,SUCCESS,18,512,0.9999999403953552,5a9441f337591320ab8ce0b63a743e9c198bf6af089a5e1428621f6af0cabd6b
+Hasini,datasets\clean\custom_faces\Hasini\slight_down.jpg,SUCCESS,19,512,1.0,84a3aedac26cd10b7f08c4a61d9e3252567c0a518c38def71f22f8f5259c5a95
+Hasini,datasets\clean\custom_faces\Hasini\slight_up.jpg,SUCCESS,20,512,1.0,63dad7ee1e0bf108c665b2f591f4473a604353afdef8bc40740c875dd549d6d4
+Meghana,datasets\clean\custom_faces\Meghana\bottom up.jpg,SUCCESS,21,512,1.0000001192092896,86f4c287e6f81a3c2025cf2bb4d4e03b5927fec896c6f4a7db2601d3ae9bf1cf
+Meghana,datasets\clean\custom_faces\Meghana\close up.jpg,SUCCESS,22,512,1.0,df0c353233c02f0f02069ca52fd9f8beefa63490186539c2571373baa067eaa2
+Meghana,datasets\clean\custom_faces\Meghana\front.jpg,SUCCESS,23,512,1.0,f3ff2c0e96eddc1d1698eb642d97b8a79a492e1a27f077e3b05c06e8d07fca6c
+Meghana,datasets\clean\custom_faces\Meghana\loose hair.jpg,SUCCESS,24,512,1.0,9db58fb6e23fd621e0620773bda6863b7a1a6b1595b64eca757bab39d697d99c
+Meghana,datasets\clean\custom_faces\Meghana\neutral.jpg,SUCCESS,25,512,1.0,bf272920971888d939bd90871dd193cdf05a1297741e944f4078783064ae7900
+Meghana,datasets\clean\custom_faces\Meghana\reflection.jpg,SUCCESS,26,512,0.9999999403953552,7f29b75f843a44da6dbf846a951d6824d03f6bbe866e74b84008adb74348c093
+Meghana,datasets\clean\custom_faces\Meghana\right .jpg,SUCCESS,27,512,1.0,09b30dcea053b8d7dfbad4394e57e5b0aa9761bcfdce616205c10ebb30ae74bc
+Meghana,datasets\clean\custom_faces\Meghana\slight left.jpg,SUCCESS,28,512,1.0,fcef1c02764a717bcf3188e27dfbb6b5ae431ab83d06695dafe9022651cb279b
+Meghana,datasets\clean\custom_faces\Meghana\slight right.jpg,SUCCESS,29,512,1.0,a30ed86a9f1c80c85fa7f9212f967a353686f9cad8005d62960de81cd13791f4
+Meghana,datasets\clean\custom_faces\Meghana\smile.jpg,SUCCESS,30,512,1.0,934d5783870ec3043febe4ca24f0675305cf85b6eb221a0de7dc6d5210e6436e
+Meghana,datasets\clean\custom_faces\Meghana\wide.jpg,SUCCESS,31,512,1.0,6cd79a644c946ec66d35f07098fe137433194511e77c3d0861afb28455d0c41e
+Raziya,datasets\clean\custom_faces\Raziya\bottom closer.jpg,SUCCESS,32,512,1.0,a670b316e1eb014e5df3699b12a70b502458f85ee77b1818f27d733b668a2ba5
+Raziya,datasets\clean\custom_faces\Raziya\bottom.jpg,SUCCESS,33,512,1.0,a09d1111738d193bb330ace5cb848f2fc33d35e70c838db7b8bd73fe22c032ab
+Raziya,datasets\clean\custom_faces\Raziya\front.jpg,SUCCESS,34,512,1.0,59cab40c30fb3b74c75b55d03c52e3d657c0892654ded30df6a60ebb450d0f8f
+Raziya,datasets\clean\custom_faces\Raziya\higher angle.jpg,SUCCESS,35,512,0.9999999403953552,ca1f8e0b8dbfae1abdc3be0b47f81de96ecaa0fcde392c67b4327f6e7ae5936f
+Raziya,datasets\clean\custom_faces\Raziya\slight left.jpg,SUCCESS,36,512,1.0,009d65f527554a697bf29056394bd513065827e29027f5b246ef88f83ce33237
+Raziya,datasets\clean\custom_faces\Raziya\slight right.jpg,SUCCESS,37,512,1.0000001192092896,d23f41be17d15f783bf8b16265e060560f83ebfc67d39f29d653e9adf8d08c6e
+Raziya,datasets\clean\custom_faces\Raziya\tiltled.jpg,SUCCESS,38,512,1.0,ece791495e75e2e18d5f4fcdefcec41331141d8e4ebb2c8bae8e28b3abd09174
+Raziya,datasets\clean\custom_faces\Raziya\toward camera.jpg,SUCCESS,39,512,1.0,11d56f5e395ffc97247a8d601bbe9cad8c76581065500e9f46c11016c001a798

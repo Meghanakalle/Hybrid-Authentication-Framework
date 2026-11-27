@@ -1,0 +1,2 @@
+timestamp,identity,face_status,face_distance,liveness_passed,liveness_reason,predicted_gesture,gesture_confidence,required_gesture,gesture_passed,access,reason
+2026-10-10T01:27:03,Meghana,MATCH,0.087117,True,correct_direction_and_return,clockwise,0.694567,backward,False,DENIED,gesture_mismatch_or_low_confidence

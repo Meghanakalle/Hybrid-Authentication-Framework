@@ -1,0 +1,22 @@
+{
+    "phase": "5G",
+    "test": "OpenCV constrained hand-crop feasibility",
+    "frames_captured": 879,
+    "failed_frame_reads": 0,
+    "candidate_frames": 86,
+    "elapsed_seconds": 30.05,
+    "average_fps": 29.25,
+    "candidate_detection_rate_percent": 9.78,
+    "average_crop_width": 113.24,
+    "average_crop_height": 167.45,
+    "average_crop_area": 23816.91,
+    "samples_saved": 10,
+    "roi": {
+        "x1": 100,
+        "y1": 40,
+        "x2": 540,
+        "y2": 440
+    },
+    "result": "REVIEW",
+    "note": "This is a heuristic feasibility test. Candidate regions are not validated hand detections."
+}

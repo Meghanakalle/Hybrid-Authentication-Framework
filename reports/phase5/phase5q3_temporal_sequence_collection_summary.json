@@ -1,0 +1,53 @@
+{
+    "phase": "5Q.3",
+    "gestures": [
+        "anticlockwise",
+        "backward",
+        "clockwise",
+        "down",
+        "forward",
+        "left",
+        "right",
+        "up",
+        "wave"
+    ],
+    "sequences_per_gesture_target": 30,
+    "frames_per_sequence": 30,
+    "total_sequences_target": 270,
+    "total_frames_target": 8100,
+    "sequence_counts": {
+        "anticlockwise": 30,
+        "backward": 30,
+        "clockwise": 30,
+        "down": 30,
+        "forward": 30,
+        "left": 30,
+        "right": 30,
+        "up": 30,
+        "wave": 30
+    },
+    "frame_counts": {
+        "anticlockwise": 900,
+        "backward": 900,
+        "clockwise": 900,
+        "down": 900,
+        "forward": 900,
+        "left": 900,
+        "right": 900,
+        "up": 900,
+        "wave": 900
+    },
+    "total_sequences_collected": 270,
+    "total_frames_collected": 8100,
+    "frame_interval_seconds": 0.1,
+    "roi": {
+        "x1": 0.15,
+        "x2": 0.85,
+        "y1": 0.1,
+        "y2": 0.9
+    },
+    "interrupted": false,
+    "elapsed_seconds": 3701.0455334186554,
+    "dataset_path": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\datasets\\raw\\webcam_gesture_sequences",
+    "manifest_path": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\results\\gesture\\phase5q3_temporal_sequence_manifest.csv"
+}

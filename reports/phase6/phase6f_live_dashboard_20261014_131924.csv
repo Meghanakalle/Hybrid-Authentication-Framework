@@ -1,0 +1,8 @@
+timestamp,identity,face_status,face_distance,liveness_passed,liveness_method,predicted_gesture,gesture_confidence,required_gesture,gesture_passed,access,reason
+2026-10-14T13:20:07,Meghana,MATCH,0.143847,True,passive_blink_or_head_motion_heuristic,right,0.552866,backward,False,DENIED,gesture_mismatch_or_check_failed
+2026-10-14T13:20:16,Meghana,MATCH,0.298913,True,passive_blink_or_head_motion_heuristic,left,0.861419,backward,False,DENIED,gesture_mismatch_or_check_failed
+2026-10-14T13:20:23,Meghana,MATCH,0.187753,True,passive_blink_or_head_motion_heuristic,left,0.711606,backward,False,DENIED,gesture_mismatch_or_check_failed
+2026-10-14T13:20:28,Meghana,MATCH,0.250262,True,passive_blink_or_head_motion_heuristic,left,0.985487,backward,False,DENIED,gesture_mismatch_or_check_failed
+2026-10-14T13:20:38,Meghana,MATCH,0.223318,True,passive_blink_or_head_motion_heuristic,backward,0.820172,backward,True,GRANTED,all_checks_passed
+2026-10-14T13:20:44,Meghana,MATCH,0.164684,True,passive_blink_or_head_motion_heuristic,backward,0.387003,backward,False,DENIED,gesture_mismatch_or_check_failed
+2026-10-14T13:20:49,Meghana,MATCH,0.235297,True,passive_blink_or_head_motion_heuristic,backward,0.719927,backward,True,GRANTED,all_checks_passed

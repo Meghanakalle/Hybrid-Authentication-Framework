@@ -1,0 +1,40 @@
+{
+    "phase": "Phase 4B",
+    "title": "Face Preprocessing and Quality Audit",
+    "status": "SUCCESS",
+    "raw_dataset": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\datasets\\raw\\custom\\faces",
+    "clean_dataset": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\datasets\\clean\\custom_faces",
+    "expected_users": [
+        "Dakshu",
+        "Hasini",
+        "Meghana",
+        "Raziya"
+    ],
+    "raw_total_images": 40,
+    "processed_images": 40,
+    "failed_images": 0,
+    "quality_check_images": 0,
+    "clean_total_images": 40,
+    "raw_user_counts": {
+        "Dakshu": 12,
+        "Hasini": 9,
+        "Meghana": 11,
+        "Raziya": 8
+    },
+    "clean_user_counts": {
+        "Dakshu": 12,
+        "Hasini": 9,
+        "Meghana": 11,
+        "Raziya": 8
+    },
+    "output_size": [
+        224,
+        224
+    ],
+    "output_format": "JPEG",
+    "output_mode": "RGB",
+    "raw_dataset_modified": false,
+    "raw_integrity_check": "PASS",
+    "invalid_generated_images": 0,
+    "manifest": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\reports\\phase4\\phase4b_face_preprocessing_manifest.csv"
+}

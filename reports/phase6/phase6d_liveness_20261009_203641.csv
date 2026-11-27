@@ -1,0 +1,5 @@
+timestamp,attempt,challenge_direction,baseline_frames,turn_frames,turn_delta,passed,reason
+2026-10-09T20:36:52,1,RIGHT,55,0,-0.546258,False,requested_turn_not_detected
+2026-10-09T20:37:04,2,LEFT,57,0,0.958724,False,requested_turn_not_detected
+2026-10-09T20:37:16,3,LEFT,57,0,2.288670,False,requested_turn_not_detected
+2026-10-09T20:37:29,4,RIGHT,56,0,-0.822004,False,requested_turn_not_detected

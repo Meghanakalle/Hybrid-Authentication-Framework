@@ -1,0 +1,10 @@
+{
+    "raw_handnavigation_images": 21600,
+    "images_copied_to_clean_dataset": 21596,
+    "images_quarantined": 4,
+    "clean_dataset_root": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\datasets\\clean\\HandNavigation",
+    "quarantine_manifest": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\datasets\\quarantine\\group84_quarantine_manifest.csv",
+    "clean_manifest": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\reports\\phase2\\phase2c_clean_dataset_manifest.csv",
+    "raw_data_modified": false,
+    "reason": "Group 84 contains exact duplicate images assigned to multiple gesture classes and crosses Train/Test."
+}

@@ -1,0 +1,81 @@
+{
+  "phase": "5Q.9",
+  "description": "Targeted controlled live validation for left and up",
+  "planned_trials": 20,
+  "completed_trials": 20,
+  "trials_per_gesture_planned": 10,
+  "target_gestures": [
+    "left",
+    "up"
+  ],
+  "sequence_length": 30,
+  "feature_dimension": 1280,
+  "total_trials": 20,
+  "correct_trials": 17,
+  "overall_accuracy": 0.85,
+  "macro_precision_over_target_classes": 1.0,
+  "macro_recall": 0.8500000000000001,
+  "macro_f1": 0.9181286549707603,
+  "per_class": {
+    "left": {
+      "support": 10,
+      "correct": 9,
+      "accuracy": 0.9,
+      "precision_within_target_test": 1.0,
+      "recall": 0.9,
+      "f1": 0.9473684210526316
+    },
+    "up": {
+      "support": 10,
+      "correct": 8,
+      "accuracy": 0.8,
+      "precision_within_target_test": 1.0,
+      "recall": 0.8,
+      "f1": 0.888888888888889
+    }
+  },
+  "confusion_matrix": {
+    "rows_ground_truth": [
+      "left",
+      "up"
+    ],
+    "columns_prediction": [
+      "anticlockwise",
+      "backward",
+      "clockwise",
+      "down",
+      "forward",
+      "left",
+      "right",
+      "up",
+      "wave"
+    ],
+    "values": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0
+      ]
+    ]
+  },
+  "average_confidence": 0.9662731066346169,
+  "evaluation_note": "Controlled webcam session; only left and up were evaluated. Not an independent-session or real-world generalization estimate.",
+  "models_modified": false
+}

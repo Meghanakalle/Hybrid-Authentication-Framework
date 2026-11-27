@@ -1,0 +1,25 @@
+{
+  "phase": "5A",
+  "dataset": "datasets\\raw\\custom\\gestures",
+  "expected_users": [
+    "Dakshu",
+    "Hasini",
+    "Meghana",
+    "Raziya"
+  ],
+  "total_images": 40,
+  "valid_images": 40,
+  "invalid_images": 0,
+  "identity_counts": {
+    "Dakshu": 8,
+    "Hasini": 8,
+    "Meghana": 14,
+    "Raziya": 10
+  },
+  "unexpected_users": [],
+  "missing_users": [],
+  "duplicate_groups": 0,
+  "duplicate_images": 0,
+  "cross_user_duplicate_groups": 0,
+  "raw_dataset_modified": false
+}

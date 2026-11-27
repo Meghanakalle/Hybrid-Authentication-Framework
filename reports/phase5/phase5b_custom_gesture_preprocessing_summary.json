@@ -1,0 +1,39 @@
+{
+    "phase": "5B",
+    "name": "Custom Gesture Dataset Preprocessing",
+    "raw_dataset": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\datasets\\raw\\custom\\gestures",
+    "clean_dataset": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\datasets\\clean\\custom_gestures",
+    "total_raw_images": 40,
+    "processed_images": 40,
+    "failed_images": 0,
+    "total_clean_images": 40,
+    "invalid_outputs": 0,
+    "raw_hash_mismatches": 0,
+    "expected_identities": [
+        "Dakshu",
+        "Hasini",
+        "Meghana",
+        "Raziya"
+    ],
+    "raw_identity_counts": {
+        "Dakshu": 8,
+        "Hasini": 8,
+        "Meghana": 14,
+        "Raziya": 10
+    },
+    "clean_identity_counts": {
+        "Dakshu": 8,
+        "Hasini": 8,
+        "Meghana": 14,
+        "Raziya": 10
+    },
+    "output_size": [
+        224,
+        224
+    ],
+    "output_format": "JPEG",
+    "output_mode": "RGB",
+    "raw_dataset_modified": false,
+    "status": "PASS",
+    "elapsed_seconds": 0.893
+}

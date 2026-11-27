@@ -1,0 +1,40 @@
+{
+    "phase": "5J",
+    "method": "Controlled webcam ROI gesture collection",
+    "camera_index": 0,
+    "images_per_class_target": 200,
+    "total_target": 1800,
+    "total_images_collected": 1800,
+    "classes": [
+        "anticlockwise",
+        "backward",
+        "clockwise",
+        "down",
+        "forward",
+        "left",
+        "right",
+        "up",
+        "wave"
+    ],
+    "class_counts": {
+        "anticlockwise": 200,
+        "backward": 200,
+        "clockwise": 200,
+        "down": 200,
+        "forward": 200,
+        "left": 200,
+        "right": 200,
+        "up": 200,
+        "wave": 200
+    },
+    "roi": {
+        "x1_ratio": 0.15,
+        "x2_ratio": 0.85,
+        "y1_ratio": 0.1,
+        "y2_ratio": 0.9
+    },
+    "capture_interval_frames": 2,
+    "collection_elapsed_seconds": 475.0247392654419,
+    "manifest": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\results\\gesture\\phase5j_webcam_gesture_manifest.csv",
+    "dataset_directory": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\datasets\\raw\\webcam_gestures"
+}

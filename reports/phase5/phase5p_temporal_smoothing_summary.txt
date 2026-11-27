@@ -1,0 +1,33 @@
+PHASE 5P - TEMPORAL GESTURE SMOOTHING
+======================================================================
+Frames processed: 458
+Failed frames: 0
+Test duration: 30.02 sec
+FPS: 15.26
+Buffer size: 15
+Minimum confidence: 0.2
+Average raw confidence: 25.76%
+Average smooth confidence: 29.00%
+Smoothed prediction changes: 12
+
+RAW PREDICTIONS
+anticlockwise: 60
+backward: 21
+clockwise: 1
+down: 0
+forward: 119
+left: 38
+right: 115
+up: 3
+wave: 100
+
+SMOOTHED PREDICTIONS
+anticlockwise: 60
+backward: 0
+clockwise: 0
+down: 0
+forward: 158
+left: 13
+right: 99
+up: 0
+wave: 85

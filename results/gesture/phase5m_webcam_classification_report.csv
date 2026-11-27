@@ -1,0 +1,13 @@
+,precision,recall,f1-score,support
+anticlockwise,1.0,1.0,1.0,30.0
+backward,1.0,1.0,1.0,30.0
+clockwise,1.0,1.0,1.0,30.0
+down,1.0,1.0,1.0,30.0
+forward,1.0,1.0,1.0,30.0
+left,1.0,1.0,1.0,30.0
+right,1.0,1.0,1.0,30.0
+up,1.0,1.0,1.0,30.0
+wave,1.0,1.0,1.0,30.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,270.0
+weighted avg,1.0,1.0,1.0,270.0

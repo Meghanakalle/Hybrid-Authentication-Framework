@@ -1,0 +1,5 @@
+timestamp,attempt,direction,baseline_samples,turn_delta,turn_detected,returned_to_center,passed,reason
+2026-10-10T00:30:00,1,RIGHT,56,0.124869,True,True,True,turn_and_return_detected
+2026-10-10T00:30:08,2,RIGHT,58,-0.286209,True,True,True,turn_and_return_detected
+2026-10-10T00:30:14,3,LEFT,59,0.259373,True,True,True,turn_and_return_detected
+2026-10-10T00:30:21,4,LEFT,54,0.393952,True,True,True,turn_and_return_detected

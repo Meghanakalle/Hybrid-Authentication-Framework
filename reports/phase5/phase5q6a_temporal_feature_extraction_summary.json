@@ -1,0 +1,29 @@
+{
+  "phase": "5Q.6A",
+  "description": "EfficientNet-B0 feature extraction for temporal gesture sequences",
+  "dataset": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\datasets\\clean\\webcam_gesture_sequences_split",
+  "model": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\models\\gesture\\efficientnet_b0_webcam_gesture_best.pth",
+  "device": "cpu",
+  "frames_per_sequence": 30,
+  "feature_dimension": 1280,
+  "batch_size": 16,
+  "splits": {
+    "train": {
+      "sequences": 189,
+      "frames": 5670
+    },
+    "val": {
+      "sequences": 36,
+      "frames": 1080
+    },
+    "test": {
+      "sequences": 45,
+      "frames": 1350
+    }
+  },
+  "total_sequences": 270,
+  "total_frames": 8100,
+  "failed_sequences": [],
+  "overall_result": "PASS",
+  "processing_time_seconds": 294.0617289543152
+}

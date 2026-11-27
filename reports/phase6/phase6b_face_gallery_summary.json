@@ -1,0 +1,29 @@
+{
+  "phase": "6B",
+  "description": "Separate four-user FaceNet gallery from existing clean images plus new Meghana live captures",
+  "candidate_images": 60,
+  "successful_embeddings": 60,
+  "failed_images": 0,
+  "embedding_dimension": 512,
+  "model": "InceptionResnetV1 pretrained on VGGFace2",
+  "detector": "MTCNN",
+  "device": "cpu",
+  "candidate_counts_by_identity": {
+    "Dakshu": 12,
+    "Hasini": 9,
+    "Meghana": 31,
+    "Raziya": 8
+  },
+  "successful_embeddings_by_identity": {
+    "Dakshu": 12,
+    "Hasini": 9,
+    "Meghana": 31,
+    "Raziya": 8
+  },
+  "embedding_file": "results\\face\\phase6_face_gallery_embeddings.npy",
+  "metadata_file": "results\\face\\phase6_face_gallery_metadata.csv",
+  "elapsed_seconds": 16.696,
+  "original_phase4c_outputs_modified": false,
+  "raw_images_modified": false,
+  "created_at_local": "2026-10-09T19:44:56"
+}

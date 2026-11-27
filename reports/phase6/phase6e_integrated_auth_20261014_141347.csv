@@ -1,0 +1,2 @@
+timestamp,identity,face_status,face_distance,liveness_passed,liveness_reason,predicted_gesture,gesture_confidence,required_gesture,gesture_passed,access,reason
+2026-10-14T14:13:47,,,,False,calibration_failed,,,,False,DENIED,liveness_calibration_failed

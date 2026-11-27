@@ -1,0 +1,15 @@
+{
+    "phase": "Phase 2 - Duplicate and Leakage Analysis",
+    "timestamp": "2026-10-04T21:52:02.631607",
+    "total_duplicate_groups": 84,
+    "total_duplicate_records": 221,
+    "leakage_classification": {
+        "WITHIN_SPLIT_DUPLICATE": 83,
+        "TRAIN_TEST_LEAKAGE": 1
+    },
+    "high_priority_cross_split_groups": 1,
+    "cross_class_groups": 1,
+    "cross_dataset_groups": 0,
+    "files_deleted": false,
+    "raw_dataset_modified": false
+}

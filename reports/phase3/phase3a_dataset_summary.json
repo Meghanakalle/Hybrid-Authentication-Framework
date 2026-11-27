@@ -1,0 +1,55 @@
+{
+    "total_images": 232606,
+    "total_valid": 232606,
+    "total_invalid": 0,
+    "datasets": {
+        "VGGFace2": {
+            "images_found": 197693,
+            "valid_images": 197693,
+            "invalid_images": 0,
+            "classes_or_users": 540,
+            "splits": {
+                "Train": 176398,
+                "Validation": 21295
+            }
+        },
+        "LFW": {
+            "images_found": 13233,
+            "valid_images": 13233,
+            "invalid_images": 0,
+            "classes_or_users": 5749,
+            "splits": {
+                "Unknown": 13233
+            }
+        },
+        "HandNavigation": {
+            "images_found": 21600,
+            "valid_images": 21600,
+            "invalid_images": 0,
+            "classes_or_users": 9,
+            "splits": {
+                "Test": 2700,
+                "Train": 18000,
+                "Validation": 900
+            }
+        },
+        "custom_faces": {
+            "images_found": 40,
+            "valid_images": 40,
+            "invalid_images": 0,
+            "classes_or_users": 4,
+            "splits": {
+                "Registered_User_Data": 40
+            }
+        },
+        "custom_gestures": {
+            "images_found": 40,
+            "valid_images": 40,
+            "invalid_images": 0,
+            "classes_or_users": 4,
+            "splits": {
+                "Registered_User_Data": 40
+            }
+        }
+    }
+}

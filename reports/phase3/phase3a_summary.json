@@ -1,0 +1,15 @@
+{
+    "datasets_scanned": [
+        "VGGFace2",
+        "LFW",
+        "HandNavigation",
+        "custom_faces",
+        "custom_gestures"
+    ],
+    "total_images_scanned": 232522,
+    "valid_images": 232522,
+    "invalid_images": 0,
+    "raw_data_modified": false,
+    "preprocessing_applied": false,
+    "purpose": "Audit image properties before applying training-time preprocessing."
+}

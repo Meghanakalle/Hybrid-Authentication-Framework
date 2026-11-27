@@ -1,0 +1,206 @@
+{
+  "phase": "5Q.10",
+  "description": "Full controlled live validation of all nine gestures",
+  "planned_trials": 45,
+  "completed_trials": 45,
+  "trials_per_gesture_planned": 5,
+  "gesture_order": [
+    "anticlockwise",
+    "backward",
+    "clockwise",
+    "down",
+    "forward",
+    "left",
+    "right",
+    "up",
+    "wave"
+  ],
+  "sequence_length": 30,
+  "feature_dimension": 1280,
+  "total_trials": 45,
+  "correct_trials": 44,
+  "overall_accuracy": 0.9777777777777777,
+  "macro_precision": 0.9814814814814815,
+  "macro_recall": 0.9777777777777779,
+  "macro_f1": 0.9775533108866442,
+  "per_class": {
+    "anticlockwise": {
+      "support": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "backward": {
+      "support": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "clockwise": {
+      "support": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1": 0.9090909090909091
+    },
+    "down": {
+      "support": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "forward": {
+      "support": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "left": {
+      "support": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "right": {
+      "support": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "up": {
+      "support": 5,
+      "correct": 4,
+      "accuracy": 0.8,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.888888888888889
+    },
+    "wave": {
+      "support": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5
+    ]
+  ],
+  "average_confidence": 0.9275940133465661,
+  "minimum_confidence": 0.4543093144893646,
+  "maximum_confidence": 0.991595447063446,
+  "evaluation_note": "Controlled webcam session; not an independent-session or real-world generalization estimate.",
+  "models_modified": false
+}

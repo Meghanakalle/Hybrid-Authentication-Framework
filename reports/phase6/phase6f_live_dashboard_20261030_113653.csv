@@ -1,0 +1,4 @@
+timestamp,identity,face_status,face_distance,liveness_passed,liveness_method,predicted_gesture,gesture_confidence,required_gesture,gesture_passed,access,reason
+2026-10-30T11:37:43,Meghana,MATCH,0.286371,True,passive_blink_or_head_motion_heuristic,left,0.989029,backward,False,DENIED,gesture_mismatch_or_check_failed
+2026-10-30T11:37:48,Hasini,MATCH,0.284970,True,passive_blink_or_head_motion_heuristic,down,0.652806,wave,False,DENIED,gesture_mismatch_or_check_failed
+2026-10-30T11:37:54,Hasini,MATCH,0.283292,True,passive_blink_or_head_motion_heuristic,clockwise,0.367426,wave,False,DENIED,gesture_mismatch_or_check_failed

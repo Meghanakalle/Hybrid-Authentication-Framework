@@ -1,0 +1,210 @@
+{
+  "phase": "5Q.8",
+  "description": "Controlled live BiLSTM gesture validation",
+  "device": "cpu",
+  "sequence_length": 30,
+  "feature_dimension": 1280,
+  "trials_per_gesture": 5,
+  "planned_trials": 45,
+  "completed_trials": 45,
+  "overall_accuracy": 0.8444444444444444,
+  "correct_trials": 38,
+  "total_trials": 45,
+  "macro_precision": 0.7978395061728395,
+  "macro_recall": 0.8444444444444444,
+  "macro_f1": 0.8037240537240538,
+  "average_confidence": 0.8750177019172245,
+  "minimum_confidence": 0.4237084686756134,
+  "maximum_confidence": 0.9940851926803589,
+  "per_class": {
+    "anticlockwise": {
+      "support": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "backward": {
+      "support": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "clockwise": {
+      "support": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "precision": 0.5555555555555556,
+      "recall": 1.0,
+      "f1": 0.7142857142857143
+    },
+    "down": {
+      "support": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "forward": {
+      "support": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "left": {
+      "support": 5,
+      "correct": 0,
+      "accuracy": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "right": {
+      "support": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "precision": 0.625,
+      "recall": 1.0,
+      "f1": 0.7692307692307693
+    },
+    "up": {
+      "support": 5,
+      "correct": 3,
+      "accuracy": 0.6,
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1": 0.7499999999999999
+    },
+    "wave": {
+      "support": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      3,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5
+    ]
+  ],
+  "gesture_order": [
+    "anticlockwise",
+    "backward",
+    "clockwise",
+    "down",
+    "forward",
+    "left",
+    "right",
+    "up",
+    "wave"
+  ],
+  "model_paths": {
+    "gesture_feature_extractor": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\models\\gesture\\efficientnet_b0_webcam_gesture_best.pth",
+    "bilstm": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\models\\gesture\\bilstm_temporal_gesture_best.pth"
+  },
+  "evaluation_note": "Controlled live validation from a webcam session. This is not an independent-session or real-world generalization estimate."
+}

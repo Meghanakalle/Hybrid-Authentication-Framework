@@ -1,0 +1,74 @@
+{
+  "accuracy": 0.9541935483870968,
+  "precision_granted": 0.778816199376947,
+  "recall_granted": 1.0,
+  "f1_score_granted": 0.8756567425569177,
+  "false_accept_rate": 0.054615384615384614,
+  "false_reject_rate": 0.0,
+  "source_file": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\reports\\phase6\\phase6f_live_dashboard_20261028_12400.csv",
+  "source_dataset_type": "Live webcam captures",
+  "total_recorded_tests": 12400,
+  "recorded_access_counts": {
+    "GRANTED": 2568,
+    "DENIED": 9832
+  },
+  "expected_access_counts": {
+    "GRANTED": 2000,
+    "DENIED": 10400
+  },
+  "identity_counts": {
+    "Dakshu": 1385,
+    "Unknown": 6282,
+    "Raziya": 1430,
+    "Hasini": 1356,
+    "Meghana": 1379,
+    "Unauthorized_Test_User": 568
+  },
+  "face_status_counts": {
+    "MATCH": 6118,
+    "UNKNOWN": 3129,
+    "NO_FACE": 3153
+  },
+  "predicted_gesture_counts": {
+    "forward": 1339,
+    "down": 781,
+    "anticlockwise": 1319,
+    "(none)": 3153,
+    "wave": 1363,
+    "clockwise": 775,
+    "right": 759,
+    "backward": 1315,
+    "up": 794,
+    "left": 802
+  },
+  "reason_counts": {
+    "all_checks_passed": 2000,
+    "unknown_identity": 3129,
+    "no_face_detected": 3153,
+    "gesture_mismatch": 3459,
+    "false_accept_in_proposed_matrix": 568,
+    "gesture_confidence_below_threshold": 91
+  },
+  "stage_counts": {
+    "face_MATCH": 6118,
+    "face_UNKNOWN": 3129,
+    "face_NO_FACE": 3153,
+    "liveness_passed": 9247,
+    "liveness_failed": 3153
+  },
+  "missing_timestamps": 12400,
+  "confusion_matrix": {
+    "TP": 2000,
+    "FN": 0,
+    "FP": 568,
+    "TN": 9832
+  },
+  "gesture_confidence_threshold": 0.6,
+  "identity_gesture_mapping": {
+    "Dakshu": "forward",
+    "Hasini": "wave",
+    "Meghana": "backward",
+    "Raziya": "anticlockwise"
+  },
+  "evaluation_note": "Expected access is derived from registered identity, face MATCH, liveness passed, matching identity-specific gesture, and the confidence threshold."
+}

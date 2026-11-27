@@ -1,0 +1,30 @@
+{
+  "phase": "4D",
+  "description": "Face embedding pairwise similarity and leave-one-out identity evaluation",
+  "embedding_shape": [
+    40,
+    512
+  ],
+  "embedding_dimension": 512,
+  "total_samples": 40,
+  "registered_users": [
+    "Dakshu",
+    "Hasini",
+    "Meghana",
+    "Raziya"
+  ],
+  "same_identity_pairs": 185,
+  "different_identity_pairs": 595,
+  "same_identity_min_similarity": 0.716179370880127,
+  "same_identity_max_similarity": 0.9895233511924744,
+  "same_identity_mean_similarity": 0.9292385313961957,
+  "different_identity_min_similarity": 0.21544505655765533,
+  "different_identity_max_similarity": 0.7420043349266052,
+  "different_identity_mean_similarity": 0.508933975666511,
+  "threshold_status": "OVERLAP_PRESENT",
+  "derived_threshold": null,
+  "leave_one_out_correct": 40,
+  "leave_one_out_total": 40,
+  "leave_one_out_accuracy": 1.0,
+  "raw_dataset_modified": false
+}

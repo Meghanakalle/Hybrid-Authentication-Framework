@@ -1,0 +1,36 @@
+{
+    "phase": "5O",
+    "model": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\models\\gesture\\efficientnet_b0_webcam_gesture_best.pth",
+    "device": "cpu",
+    "frames": 455,
+    "elapsed_seconds": 30.374526262283325,
+    "fps": 14.97965749559633,
+    "average_confidence": 0.24401410523351733,
+    "average_confidence_percent": 24.401410523351732,
+    "average_brightness": 126.05941304556679,
+    "average_contrast": 47.31820092724298,
+    "average_skin_ratio": 0.29340331009206566,
+    "average_skin_ratio_percent": 29.340331009206565,
+    "prediction_changes": 77,
+    "prediction_change_rate": 0.16923076923076924,
+    "prediction_change_rate_percent": 16.923076923076923,
+    "unique_predictions": 7,
+    "prediction_distribution": {
+        "anticlockwise": 68,
+        "backward": 0,
+        "clockwise": 6,
+        "down": 0,
+        "forward": 114,
+        "left": 61,
+        "right": 90,
+        "up": 8,
+        "wave": 108
+    },
+    "roi": {
+        "x1_ratio": 0.15,
+        "x2_ratio": 0.85,
+        "y1_ratio": 0.1,
+        "y2_ratio": 0.9
+    },
+    "result_csv": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\results\\gesture\\phase5o_live_diagnostic.csv"
+}

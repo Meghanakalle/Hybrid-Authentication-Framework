@@ -1,0 +1,63 @@
+{
+    "phase": "Phase 3E",
+    "title": "Gesture Classifier Training",
+    "status": "SUCCESS",
+    "model": "EfficientNet-B0",
+    "dataset": "Clean HandNavigation",
+    "raw_dataset_modified": false,
+    "clean_dataset_modified": false,
+    "scikit_learn_used": false,
+    "scipy_used": false,
+    "horizontal_flip": false,
+    "reason_horizontal_flip_disabled": "Directional gestures such as left and right would become label-inconsistent after flipping.",
+    "classes": [
+        "anticlockwise",
+        "backward",
+        "clockwise",
+        "down",
+        "forward",
+        "left",
+        "right",
+        "up",
+        "wave"
+    ],
+    "class_mapping": {
+        "anticlockwise": 0,
+        "backward": 1,
+        "clockwise": 2,
+        "down": 3,
+        "forward": 4,
+        "left": 5,
+        "right": 6,
+        "up": 7,
+        "wave": 8
+    },
+    "dataset_sizes": {
+        "train": 17997,
+        "validation": 900,
+        "test": 2699,
+        "total": 21596
+    },
+    "training": {
+        "max_epochs": 15,
+        "best_validation_accuracy": 1.0,
+        "total_training_time_seconds": 12734.733382701874
+    },
+    "test": {
+        "loss": 0.005106648353770023,
+        "accuracy": 0.9992589848091886,
+        "macro_precision": 0.9992617201919527,
+        "macro_recall": 0.9992592592592592,
+        "macro_f1": 0.9992592572016403,
+        "weighted_precision": 0.9992614466536763,
+        "weighted_recall": 0.9992589848091886,
+        "weighted_f1": 0.9992589827508073
+    },
+    "output_files": {
+        "best_model": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\models\\gesture\\efficientnet_b0_gesture_best.pth",
+        "training_history": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\results\\gesture\\training_history.csv",
+        "metrics": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\results\\gesture\\gesture_test_metrics.json",
+        "classification_report": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\results\\gesture\\gesture_classification_report.csv",
+        "confusion_matrix": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\results\\gesture\\gesture_confusion_matrix.csv"
+    }
+}

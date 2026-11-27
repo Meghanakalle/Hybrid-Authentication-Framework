@@ -1,0 +1,23 @@
+{
+    "phase": "5I",
+    "method": "OpenCV MOG2 motion-based foreground detection",
+    "mediapipe_used": false,
+    "test_seconds": 30,
+    "frames_captured": 883,
+    "failed_frame_reads": 0,
+    "candidate_frames": 302,
+    "candidate_detection_rate_percent": 34.20158550396376,
+    "elapsed_seconds": 30.44686007499695,
+    "average_fps": 29.001348507694633,
+    "average_crop_width_pixels": 185.51986754966887,
+    "average_crop_height_pixels": 189.25827814569536,
+    "average_crop_area_pixels": 56452.1357615894,
+    "sample_crops_saved": 10,
+    "interpretation": "Motion-based candidate regions were detected, but detection was inconsistent.",
+    "roi": {
+        "x1_ratio": 0.2,
+        "x2_ratio": 0.8,
+        "y1_ratio": 0.1,
+        "y2_ratio": 0.95
+    }
+}

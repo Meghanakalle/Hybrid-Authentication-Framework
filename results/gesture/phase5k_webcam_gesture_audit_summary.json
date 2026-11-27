@@ -1,0 +1,156 @@
+{
+    "phase": "5K",
+    "timestamp": "2026-10-07T23:08:35.777857",
+    "dataset_directory": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\datasets\\raw\\webcam_gestures",
+    "expected": {
+        "total_images": 1800,
+        "images_per_class": 200,
+        "classes": [
+            "anticlockwise",
+            "backward",
+            "clockwise",
+            "down",
+            "forward",
+            "left",
+            "right",
+            "up",
+            "wave"
+        ],
+        "width": 448,
+        "height": 384
+    },
+    "observed": {
+        "total_files": 1800,
+        "valid_images": 1800,
+        "invalid_images": 0,
+        "class_counts": {
+            "anticlockwise": 200,
+            "backward": 200,
+            "clockwise": 200,
+            "down": 200,
+            "forward": 200,
+            "left": 200,
+            "right": 200,
+            "up": 200,
+            "wave": 200
+        },
+        "dimensions": {
+            "448x384": 1800
+        },
+        "formats": {
+            "JPEG": 1800
+        },
+        "modes": {
+            "RGB": 1800
+        },
+        "extensions": {
+            ".jpg": 1800
+        }
+    },
+    "duplicates": {
+        "duplicate_groups": 102,
+        "duplicate_images": 204,
+        "within_class_duplicate_groups": 102,
+        "cross_class_duplicate_groups": 0
+    },
+    "sequence_check": {
+        "anticlockwise": {
+            "file_count": 200,
+            "numeric_filenames": 200,
+            "sequence_ok": true,
+            "min_number": 1,
+            "max_number": 200,
+            "missing_numbers": [],
+            "extra_numbers": []
+        },
+        "backward": {
+            "file_count": 200,
+            "numeric_filenames": 200,
+            "sequence_ok": true,
+            "min_number": 1,
+            "max_number": 200,
+            "missing_numbers": [],
+            "extra_numbers": []
+        },
+        "clockwise": {
+            "file_count": 200,
+            "numeric_filenames": 200,
+            "sequence_ok": true,
+            "min_number": 1,
+            "max_number": 200,
+            "missing_numbers": [],
+            "extra_numbers": []
+        },
+        "down": {
+            "file_count": 200,
+            "numeric_filenames": 200,
+            "sequence_ok": true,
+            "min_number": 1,
+            "max_number": 200,
+            "missing_numbers": [],
+            "extra_numbers": []
+        },
+        "forward": {
+            "file_count": 200,
+            "numeric_filenames": 200,
+            "sequence_ok": true,
+            "min_number": 1,
+            "max_number": 200,
+            "missing_numbers": [],
+            "extra_numbers": []
+        },
+        "left": {
+            "file_count": 200,
+            "numeric_filenames": 200,
+            "sequence_ok": true,
+            "min_number": 1,
+            "max_number": 200,
+            "missing_numbers": [],
+            "extra_numbers": []
+        },
+        "right": {
+            "file_count": 200,
+            "numeric_filenames": 200,
+            "sequence_ok": true,
+            "min_number": 1,
+            "max_number": 200,
+            "missing_numbers": [],
+            "extra_numbers": []
+        },
+        "up": {
+            "file_count": 200,
+            "numeric_filenames": 200,
+            "sequence_ok": true,
+            "min_number": 1,
+            "max_number": 200,
+            "missing_numbers": [],
+            "extra_numbers": []
+        },
+        "wave": {
+            "file_count": 200,
+            "numeric_filenames": 200,
+            "sequence_ok": true,
+            "min_number": 1,
+            "max_number": 200,
+            "missing_numbers": [],
+            "extra_numbers": []
+        }
+    },
+    "missing_classes": [],
+    "unexpected_classes": [],
+    "unexpected_extension_files": [],
+    "invalid_files": [],
+    "raw_dataset_modified": false,
+    "result": "PASS_WITH_DUPLICATES_REVIEW",
+    "basic_checks": {
+        "total_count": true,
+        "classes": true,
+        "class_balance": true,
+        "valid_images": true,
+        "extensions": true,
+        "dimensions": true,
+        "format": true,
+        "rgb": true,
+        "sequence": true
+    }
+}

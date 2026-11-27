@@ -1,0 +1,125 @@
+{
+    "phase": "5L",
+    "timestamp": "2026-10-07T23:10:51.044431",
+    "source_dataset": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\datasets\\raw\\webcam_gestures",
+    "output_dataset": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\datasets\\clean\\webcam_gestures_split",
+    "split_strategy": "Contiguous temporal block split",
+    "split_definition": {
+        "train": "images 1-140",
+        "validation": "images 141-170",
+        "test": "images 171-200"
+    },
+    "classes": [
+        "anticlockwise",
+        "backward",
+        "clockwise",
+        "down",
+        "forward",
+        "left",
+        "right",
+        "up",
+        "wave"
+    ],
+    "images_per_class": {
+        "source": 200,
+        "train": 140,
+        "validation": 30,
+        "test": 30
+    },
+    "totals": {
+        "source": 1800,
+        "train": 1260,
+        "validation": 270,
+        "test": 270,
+        "combined": 1800
+    },
+    "class_counts": {
+        "train": {
+            "anticlockwise": 140,
+            "backward": 140,
+            "clockwise": 140,
+            "down": 140,
+            "forward": 140,
+            "left": 140,
+            "right": 140,
+            "up": 140,
+            "wave": 140
+        },
+        "validation": {
+            "anticlockwise": 30,
+            "backward": 30,
+            "clockwise": 30,
+            "down": 30,
+            "forward": 30,
+            "left": 30,
+            "right": 30,
+            "up": 30,
+            "wave": 30
+        },
+        "test": {
+            "anticlockwise": 30,
+            "backward": 30,
+            "clockwise": 30,
+            "down": 30,
+            "forward": 30,
+            "left": 30,
+            "right": 30,
+            "up": 30,
+            "wave": 30
+        }
+    },
+    "overlap_check": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+    },
+    "temporal_boundaries": {
+        "anticlockwise": {
+            "train_images": "1-140",
+            "validation_images": "141-170",
+            "test_images": "171-200"
+        },
+        "backward": {
+            "train_images": "1-140",
+            "validation_images": "141-170",
+            "test_images": "171-200"
+        },
+        "clockwise": {
+            "train_images": "1-140",
+            "validation_images": "141-170",
+            "test_images": "171-200"
+        },
+        "down": {
+            "train_images": "1-140",
+            "validation_images": "141-170",
+            "test_images": "171-200"
+        },
+        "forward": {
+            "train_images": "1-140",
+            "validation_images": "141-170",
+            "test_images": "171-200"
+        },
+        "left": {
+            "train_images": "1-140",
+            "validation_images": "141-170",
+            "test_images": "171-200"
+        },
+        "right": {
+            "train_images": "1-140",
+            "validation_images": "141-170",
+            "test_images": "171-200"
+        },
+        "up": {
+            "train_images": "1-140",
+            "validation_images": "141-170",
+            "test_images": "171-200"
+        },
+        "wave": {
+            "train_images": "1-140",
+            "validation_images": "141-170",
+            "test_images": "171-200"
+        }
+    },
+    "raw_dataset_modified": false,
+    "result": "PASS"
+}

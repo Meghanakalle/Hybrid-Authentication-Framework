@@ -1,0 +1,45 @@
+{
+    "project": "Hybrid Authentication Framework Using Face and Hand Gestures",
+    "phase": "Phase 1 - Dataset Audit",
+    "timestamp": "2026-10-04T21:33:40.974795",
+    "environment": {
+        "timestamp": "2026-10-04T21:29:53.912465",
+        "python_version": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "operating_system": "Windows",
+        "machine": "AMD64",
+        "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+        "cpu_count": 12,
+        "ram_total_gb": 15.63,
+        "ram_available_gb": 5.51,
+        "project_root": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project",
+        "dataset_root": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\datasets\\raw"
+    },
+    "total_images_discovered": 232606,
+    "valid_images": 232606,
+    "corrupted_images": 0,
+    "exact_duplicate_groups": 84,
+    "dataset_counts": {
+        "VGGFace2": 197693,
+        "HandNavigation": 21600,
+        "LFW": 13233,
+        "custom_gestures": 40,
+        "custom_faces": 40
+    },
+    "final_registered_users": [
+        "Dakshu",
+        "Hasini",
+        "Meghana",
+        "Raziya"
+    ],
+    "dataset_purposes": {
+        "VGGFace2": "Face-recognition development/training/evaluation. Not the final registered-user database.",
+        "LFW": "Face-recognition development/evaluation dataset.",
+        "HaGRID": "Generic hand gesture recognition development dataset.",
+        "HandNavigation": "Generic hand gesture classification dataset.",
+        "custom": "Final registered-user authentication data for Dakshu, Hasini, Meghana and Raziya.",
+        "faces": "Final registered-user face authentication data.",
+        "gestures": "Final registered-user hand gesture authentication data."
+    },
+    "deletion_performed": false
+}

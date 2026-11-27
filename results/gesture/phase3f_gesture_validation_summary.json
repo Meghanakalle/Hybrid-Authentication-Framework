@@ -1,0 +1,105 @@
+{
+    "phase": "Phase 3F",
+    "status": "SUCCESS",
+    "purpose": "Validation of saved gesture classifier",
+    "model": "EfficientNet-B0",
+    "model_checkpoint": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\models\\gesture\\efficientnet_b0_gesture_best.pth",
+    "dataset": "Clean HandNavigation Test",
+    "device": "cpu",
+    "classes": [
+        "anticlockwise",
+        "backward",
+        "clockwise",
+        "down",
+        "forward",
+        "left",
+        "right",
+        "up",
+        "wave"
+    ],
+    "images_per_class": 10,
+    "total_images_tested": 90,
+    "correct_predictions": 90,
+    "incorrect_predictions": 0,
+    "validation_accuracy": 1.0,
+    "validation_accuracy_percent": 100.0,
+    "average_confidence": 0.9991572545634375,
+    "average_confidence_percent": 99.91572545634375,
+    "per_class": [
+        {
+            "class": "anticlockwise",
+            "images_tested": 10,
+            "correct": 10,
+            "incorrect": 0,
+            "accuracy": 1.0,
+            "average_confidence": 0.9995181918144226
+        },
+        {
+            "class": "backward",
+            "images_tested": 10,
+            "correct": 10,
+            "incorrect": 0,
+            "accuracy": 1.0,
+            "average_confidence": 0.9993732154369355
+        },
+        {
+            "class": "clockwise",
+            "images_tested": 10,
+            "correct": 10,
+            "incorrect": 0,
+            "accuracy": 1.0,
+            "average_confidence": 0.999519944190979
+        },
+        {
+            "class": "down",
+            "images_tested": 10,
+            "correct": 10,
+            "incorrect": 0,
+            "accuracy": 1.0,
+            "average_confidence": 0.9992174208164215
+        },
+        {
+            "class": "forward",
+            "images_tested": 10,
+            "correct": 10,
+            "incorrect": 0,
+            "accuracy": 1.0,
+            "average_confidence": 0.9993790984153748
+        },
+        {
+            "class": "left",
+            "images_tested": 10,
+            "correct": 10,
+            "incorrect": 0,
+            "accuracy": 1.0,
+            "average_confidence": 0.9994270145893097
+        },
+        {
+            "class": "right",
+            "images_tested": 10,
+            "correct": 10,
+            "incorrect": 0,
+            "accuracy": 1.0,
+            "average_confidence": 0.9994252741336822
+        },
+        {
+            "class": "up",
+            "images_tested": 10,
+            "correct": 10,
+            "incorrect": 0,
+            "accuracy": 1.0,
+            "average_confidence": 0.9968374371528625
+        },
+        {
+            "class": "wave",
+            "images_tested": 10,
+            "correct": 10,
+            "incorrect": 0,
+            "accuracy": 1.0,
+            "average_confidence": 0.9997176945209503
+        }
+    ],
+    "dataset_modified": false,
+    "model_retrained": false,
+    "results_csv": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\results\\gesture\\phase3f_gesture_validation.csv"
+}

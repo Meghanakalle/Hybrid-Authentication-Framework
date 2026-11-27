@@ -1,0 +1,10 @@
+{
+    "raw_images": 21600,
+    "clean_images": 21596,
+    "expected_clean_images": 21596,
+    "quarantined_images": 4,
+    "remaining_exact_duplicate_groups": 0,
+    "remaining_train_test_leakage_groups": 0,
+    "verification_passed": true,
+    "raw_data_modified": false
+}

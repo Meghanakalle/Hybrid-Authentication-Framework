@@ -1,0 +1,12 @@
+{
+    "raw_images": 21600,
+    "clean_images": 21596,
+    "expected_clean_images": 21596,
+    "invalid_clean_images": 0,
+    "classes": 9,
+    "splits": 3,
+    "exact_duplicate_groups": 0,
+    "train_test_leakage_groups": 0,
+    "raw_data_modified": false,
+    "status": "PASS"
+}

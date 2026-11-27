@@ -1,0 +1,111 @@
+{
+    "phase": "5Q.2",
+    "gesture": "wave",
+    "expected_sequences": 5,
+    "actual_sequences": 5,
+    "expected_frames_per_sequence": 30,
+    "total_frames": 150,
+    "invalid_images": 0,
+    "sequence_count_pass": true,
+    "total_count_pass": true,
+    "invalid_images_pass": true,
+    "all_sequences_pass": true,
+    "overall_result": "PASS",
+    "sequences": [
+        {
+            "sequence": "wave_seq_001",
+            "frame_count": 30,
+            "valid_frames": 30,
+            "invalid_frames": 0,
+            "unique_dimensions": [
+                [
+                    448,
+                    384
+                ]
+            ],
+            "dimensions_consistent": true,
+            "average_frame_difference": 1.6437408998486254,
+            "minimum_frame_difference": 1.0369059244791667,
+            "maximum_frame_difference": 2.342099144345238,
+            "changing_frame_pairs": 29,
+            "changing_frame_pair_ratio": 1.0,
+            "status": "PASS"
+        },
+        {
+            "sequence": "wave_seq_002",
+            "frame_count": 30,
+            "valid_frames": 30,
+            "invalid_frames": 0,
+            "unique_dimensions": [
+                [
+                    448,
+                    384
+                ]
+            ],
+            "dimensions_consistent": true,
+            "average_frame_difference": 3.813891280852319,
+            "minimum_frame_difference": 1.1732235863095237,
+            "maximum_frame_difference": 8.963192894345237,
+            "changing_frame_pairs": 29,
+            "changing_frame_pair_ratio": 1.0,
+            "status": "PASS"
+        },
+        {
+            "sequence": "wave_seq_003",
+            "frame_count": 30,
+            "valid_frames": 30,
+            "invalid_frames": 0,
+            "unique_dimensions": [
+                [
+                    448,
+                    384
+                ]
+            ],
+            "dimensions_consistent": true,
+            "average_frame_difference": 2.751619586412151,
+            "minimum_frame_difference": 1.0123116629464286,
+            "maximum_frame_difference": 7.275861467633929,
+            "changing_frame_pairs": 29,
+            "changing_frame_pair_ratio": 1.0,
+            "status": "PASS"
+        },
+        {
+            "sequence": "wave_seq_004",
+            "frame_count": 30,
+            "valid_frames": 30,
+            "invalid_frames": 0,
+            "unique_dimensions": [
+                [
+                    448,
+                    384
+                ]
+            ],
+            "dimensions_consistent": true,
+            "average_frame_difference": 2.2806454613095237,
+            "minimum_frame_difference": 1.0284772600446428,
+            "maximum_frame_difference": 6.4567987351190474,
+            "changing_frame_pairs": 29,
+            "changing_frame_pair_ratio": 1.0,
+            "status": "PASS"
+        },
+        {
+            "sequence": "wave_seq_005",
+            "frame_count": 30,
+            "valid_frames": 30,
+            "invalid_frames": 0,
+            "unique_dimensions": [
+                [
+                    448,
+                    384
+                ]
+            ],
+            "dimensions_consistent": true,
+            "average_frame_difference": 4.743199340619869,
+            "minimum_frame_difference": 1.3625604538690477,
+            "maximum_frame_difference": 14.156529017857142,
+            "changing_frame_pairs": 29,
+            "changing_frame_pair_ratio": 1.0,
+            "status": "PASS"
+        }
+    ]
+}

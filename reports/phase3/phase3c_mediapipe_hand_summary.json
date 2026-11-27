@@ -1,0 +1,132 @@
+{
+    "phase": "Phase 3C",
+    "title": "MediaPipe Hand Landmark Feasibility Audit",
+    "dataset": {
+        "name": "HandNavigation",
+        "source": "datasets/clean/HandNavigation",
+        "expected_images": 21596,
+        "images_processed": 21596
+    },
+    "model": {
+        "api": "MediaPipe Tasks",
+        "model": "hand_landmarker.task",
+        "model_size_bytes": 7819105,
+        "num_hands": 1,
+        "min_hand_detection_confidence": 0.5,
+        "min_hand_presence_confidence": 0.5,
+        "min_tracking_confidence": 0.5
+    },
+    "overall": {
+        "valid_images": 21596,
+        "invalid_images": 0,
+        "hands_detected": 0,
+        "failed_detection": 21596,
+        "detection_rate_percent": 0.0
+    },
+    "split_summary": [
+        {
+            "split": "Test",
+            "images": 2699,
+            "valid_images": 2699,
+            "detected_hands": 0,
+            "failed_detection": 2699,
+            "detection_rate_percent": 0.0
+        },
+        {
+            "split": "Train",
+            "images": 17997,
+            "valid_images": 17997,
+            "detected_hands": 0,
+            "failed_detection": 17997,
+            "detection_rate_percent": 0.0
+        },
+        {
+            "split": "Validation",
+            "images": 900,
+            "valid_images": 900,
+            "detected_hands": 0,
+            "failed_detection": 900,
+            "detection_rate_percent": 0.0
+        }
+    ],
+    "class_summary": [
+        {
+            "class": "anticlockwise",
+            "images": 2400,
+            "valid_images": 2400,
+            "detected_hands": 0,
+            "failed_detection": 2400,
+            "detection_rate_percent": 0.0
+        },
+        {
+            "class": "backward",
+            "images": 2400,
+            "valid_images": 2400,
+            "detected_hands": 0,
+            "failed_detection": 2400,
+            "detection_rate_percent": 0.0
+        },
+        {
+            "class": "clockwise",
+            "images": 2398,
+            "valid_images": 2398,
+            "detected_hands": 0,
+            "failed_detection": 2398,
+            "detection_rate_percent": 0.0
+        },
+        {
+            "class": "down",
+            "images": 2400,
+            "valid_images": 2400,
+            "detected_hands": 0,
+            "failed_detection": 2400,
+            "detection_rate_percent": 0.0
+        },
+        {
+            "class": "forward",
+            "images": 2400,
+            "valid_images": 2400,
+            "detected_hands": 0,
+            "failed_detection": 2400,
+            "detection_rate_percent": 0.0
+        },
+        {
+            "class": "left",
+            "images": 2400,
+            "valid_images": 2400,
+            "detected_hands": 0,
+            "failed_detection": 2400,
+            "detection_rate_percent": 0.0
+        },
+        {
+            "class": "right",
+            "images": 2400,
+            "valid_images": 2400,
+            "detected_hands": 0,
+            "failed_detection": 2400,
+            "detection_rate_percent": 0.0
+        },
+        {
+            "class": "up",
+            "images": 2399,
+            "valid_images": 2399,
+            "detected_hands": 0,
+            "failed_detection": 2399,
+            "detection_rate_percent": 0.0
+        },
+        {
+            "class": "wave",
+            "images": 2399,
+            "valid_images": 2399,
+            "detected_hands": 0,
+            "failed_detection": 2399,
+            "detection_rate_percent": 0.0
+        }
+    ],
+    "raw_data_modified": false,
+    "clean_dataset_modified": false,
+    "reports": {
+        "csv": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\reports\\phase3\\phase3c_mediapipe_hand_audit.csv",
+        "json": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\reports\\phase3\\phase3c_mediapipe_hand_summary.json"
+    }
+}

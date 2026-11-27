@@ -1,0 +1,2 @@
+duplicate_group,number_of_files,datasets,classes,splits,same_dataset,same_class,leakage_type
+84,4,HandNavigation,clockwise | up | wave,Test | Train,True,False,TRAIN_TEST_LEAKAGE

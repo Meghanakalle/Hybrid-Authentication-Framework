@@ -1,0 +1,6 @@
+dataset,image_count
+VGGFace2,197693
+HandNavigation,21600
+LFW,13233
+custom_faces,40
+custom_gestures,40

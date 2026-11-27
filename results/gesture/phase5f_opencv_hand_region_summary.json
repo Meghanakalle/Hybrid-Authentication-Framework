@@ -1,0 +1,15 @@
+{
+    "phase": "5F",
+    "test": "OpenCV hand-region feasibility",
+    "frames_captured": 289,
+    "failed_frame_reads": 0,
+    "candidate_frames": 289,
+    "elapsed_seconds": 10.03,
+    "average_fps": 28.8,
+    "candidate_detection_rate_percent": 100.0,
+    "average_candidate_area": 81454.54,
+    "average_candidate_width": 462.52,
+    "average_candidate_height": 363.39,
+    "result": "PROMISING",
+    "note": "This is a heuristic OpenCV feasibility test, not a validated hand detector."
+}

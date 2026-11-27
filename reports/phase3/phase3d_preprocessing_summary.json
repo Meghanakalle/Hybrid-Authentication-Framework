@@ -1,0 +1,131 @@
+{
+    "phase": "Phase 3D",
+    "title": "Gesture Dataset Model-Ready Preprocessing",
+    "dataset": {
+        "path": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\datasets\\clean\\HandNavigation",
+        "images_discovered": 21596,
+        "expected_images": 21596
+    },
+    "splits": {
+        "Train": {
+            "expected": 17997,
+            "actual": 17997,
+            "passed": true
+        },
+        "Validation": {
+            "expected": 900,
+            "actual": 900,
+            "passed": true
+        },
+        "Test": {
+            "expected": 2699,
+            "actual": 2699,
+            "passed": true
+        }
+    },
+    "classes": {
+        "expected": [
+            "anticlockwise",
+            "backward",
+            "clockwise",
+            "down",
+            "forward",
+            "left",
+            "right",
+            "up",
+            "wave"
+        ],
+        "found": [
+            "anticlockwise",
+            "backward",
+            "clockwise",
+            "down",
+            "forward",
+            "left",
+            "right",
+            "up",
+            "wave"
+        ],
+        "missing": [],
+        "unexpected": []
+    },
+    "image_validation": {
+        "invalid_images": 0,
+        "dimensions": {
+            "640x480": 21596
+        },
+        "modes": {
+            "RGB": 21596
+        },
+        "formats": {
+            "PNG": 21596
+        }
+    },
+    "preprocessing": {
+        "image_size": 224,
+        "normalization_mean": [
+            0.485,
+            0.456,
+            0.406
+        ],
+        "normalization_std": [
+            0.229,
+            0.224,
+            0.225
+        ],
+        "train_augmentation": [
+            "Resize 224x224",
+            "RandomHorizontalFlip p=0.5",
+            "RandomRotation +/-10 degrees",
+            "ToTensor",
+            "ImageNet normalization"
+        ],
+        "evaluation_pipeline": [
+            "Resize 224x224",
+            "ToTensor",
+            "ImageNet normalization"
+        ]
+    },
+    "dataloader": {
+        "batch_size": 32,
+        "num_workers": 0,
+        "train_samples": 17997,
+        "validation_samples": 900,
+        "test_samples": 2699,
+        "train_batches": 563,
+        "validation_batches": 29,
+        "test_batches": 85,
+        "sample_batch_shape": [
+            32,
+            3,
+            224,
+            224
+        ],
+        "sample_label_shape": [
+            32
+        ]
+    },
+    "tensor_checks": {
+        "batch_dimension": true,
+        "channel_dimension": true,
+        "height": true,
+        "width": true,
+        "label_dimension": true,
+        "batch_label_match": true,
+        "finite_values": true
+    },
+    "sample_tensor_statistics": {
+        "min": -2.1179039478302,
+        "max": 2.248908281326294,
+        "mean": -1.943279504776001,
+        "std": 0.346684068441391
+    },
+    "cuda_available": false,
+    "final_result": "SUCCESS",
+    "raw_data_modified": false,
+    "clean_dataset_modified": false,
+    "reports": {
+        "csv": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\reports\\phase3\\phase3d_dataset_manifest.csv",
+        "json": "C:\\Users\\meghana\\OneDrive\\Desktop\\major project\\Project\\reports\\phase3\\phase3d_preprocessing_summary.json"
+    }
+}

@@ -1,0 +1,41 @@
+# Dataset folders
+dataset/
+datasets/
+data/
+face_dataset/
+hand_dataset/
+Face_Dataset/
+Hand_Dataset/
+
+# Image files
+*.png
+*.jpg
+*.jpeg
+*.jpe
+*.gif
+*.bmp
+*.webp
+*.tiff
+
+# Virtual environments
+.venv/
+venv/
+env/
+.facenet_venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Private configuration
+.env
+.env.*
+
+# Backup files
+*.bak
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

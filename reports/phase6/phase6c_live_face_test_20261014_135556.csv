@@ -1,0 +1,3 @@
+timestamp,attempt,status,identity,candidate_identity,distance,threshold,face_detected,per_identity_distance,message
+2026-10-14T13:56:14,1,MATCH,Meghana,Meghana,0.362983,0.365,True,"{""Dakshu"": 0.6581843694051107, ""Hasini"": 0.6760512391726176, ""Meghana"": 0.36298253138860065, ""Raziya"": 0.7546871503194174}",Threshold match; verify with independent trials.
+2026-10-14T13:56:21,2,MATCH,Meghana,Meghana,0.205807,0.365,True,"{""Dakshu"": 0.5688453316688538, ""Hasini"": 0.6262101531028748, ""Meghana"": 0.2058070699373881, ""Raziya"": 0.6019994616508484}",Threshold match; verify with independent trials.

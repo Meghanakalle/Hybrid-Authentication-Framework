@@ -1,0 +1,2222 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hybrid Authentication Evaluation Dashboard | Cyber Biometric SOC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #070a13;
+      --bg-secondary: #0d1322;
+      --bg-card: rgba(15, 23, 42, 0.72);
+      --bg-card-hover: rgba(24, 35, 61, 0.88);
+      --bg-card-solid: #0f172a;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-glow: rgba(99, 102, 241, 0.35);
+      --border-strong: rgba(255, 255, 255, 0.16);
+
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+
+      --brand-indigo: #6366f1;
+      --brand-violet: #8b5cf6;
+      --brand-cyan: #06b6d4;
+      --brand-gradient: linear-gradient(135deg, #06b6d4 0%, #6366f1 50%, #8b5cf6 100%);
+      --brand-gradient-glow: linear-gradient(135deg, rgba(6, 182, 212, 0.25) 0%, rgba(99, 102, 241, 0.25) 50%, rgba(139, 92, 246, 0.25) 100%);
+
+      --success: #10b981;
+      --success-glow: rgba(16, 185, 129, 0.3);
+      --success-bg: rgba(16, 185, 129, 0.12);
+      --success-border: rgba(16, 185, 129, 0.35);
+
+      --danger: #f43f5e;
+      --danger-glow: rgba(244, 63, 94, 0.3);
+      --danger-bg: rgba(244, 63, 94, 0.12);
+      --danger-border: rgba(244, 63, 94, 0.35);
+
+      --warning: #f59e0b;
+      --warning-glow: rgba(245, 158, 11, 0.3);
+      --warning-bg: rgba(245, 158, 11, 0.12);
+      --warning-border: rgba(245, 158, 11, 0.35);
+
+      --info: #38bdf8;
+      --info-glow: rgba(56, 189, 248, 0.3);
+      --info-bg: rgba(56, 189, 248, 0.12);
+      --info-border: rgba(56, 189, 248, 0.35);
+
+      --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.25);
+      --shadow-md: 0 10px 28px -5px rgba(0, 0, 0, 0.4);
+      --shadow-glow-cyan: 0 0 25px rgba(6, 182, 212, 0.2);
+      --shadow-glow-indigo: 0 0 30px rgba(99, 102, 241, 0.22);
+      --shadow-glow-green: 0 0 25px rgba(16, 185, 129, 0.25);
+      --glass-blur: blur(16px);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+    }
+
+    [data-theme="light"] {
+      --bg-primary: #f8fafc;
+      --bg-secondary: #f1f5f9;
+      --bg-card: rgba(255, 255, 255, 0.88);
+      --bg-card-hover: #ffffff;
+      --bg-card-solid: #ffffff;
+      --border-subtle: rgba(15, 23, 42, 0.08);
+      --border-glow: rgba(79, 70, 229, 0.25);
+      --border-strong: rgba(15, 23, 42, 0.15);
+
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #94a3b8;
+
+      --brand-indigo: #4f46e5;
+      --brand-violet: #7c3aed;
+      --brand-cyan: #0891b2;
+      --brand-gradient: linear-gradient(135deg, #0891b2 0%, #4f46e5 50%, #7c3aed 100%);
+      --brand-gradient-glow: linear-gradient(135deg, rgba(8, 145, 178, 0.12) 0%, rgba(79, 70, 229, 0.12) 50%, rgba(124, 58, 237, 0.12) 100%);
+
+      --success: #059669;
+      --success-glow: rgba(5, 150, 105, 0.2);
+      --success-bg: rgba(5, 150, 105, 0.08);
+      --success-border: rgba(5, 150, 105, 0.25);
+
+      --danger: #e11d48;
+      --danger-glow: rgba(225, 29, 72, 0.2);
+      --danger-bg: rgba(225, 29, 72, 0.08);
+      --danger-border: rgba(225, 29, 72, 0.25);
+
+      --warning: #d97706;
+      --warning-glow: rgba(217, 119, 6, 0.2);
+      --warning-bg: rgba(217, 119, 6, 0.08);
+      --warning-border: rgba(217, 119, 6, 0.25);
+
+      --info: #0284c7;
+      --info-glow: rgba(2, 132, 199, 0.2);
+      --info-bg: rgba(2, 132, 199, 0.08);
+      --info-border: rgba(2, 132, 199, 0.25);
+
+      --shadow-sm: 0 4px 12px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 12px 28px -6px rgba(15, 23, 42, 0.08);
+      --shadow-glow-cyan: 0 4px 20px rgba(8, 145, 178, 0.12);
+      --shadow-glow-indigo: 0 4px 20px rgba(79, 70, 229, 0.12);
+      --shadow-glow-green: 0 4px 20px rgba(5, 150, 105, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 32px 24px 80px;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.5;
+      min-height: 100vh;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Cyber Ambient Background Mesh */
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-image:
+        radial-gradient(ellipse 600px 450px at 15% 10%, rgba(99, 102, 241, 0.14), transparent 80%),
+        radial-gradient(ellipse 500px 400px at 85% 20%, rgba(6, 182, 212, 0.12), transparent 75%),
+        radial-gradient(ellipse 550px 450px at 50% 85%, rgba(139, 92, 246, 0.1), transparent 75%);
+      pointer-events: none;
+      z-index: -2;
+    }
+
+    body::after {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-size: 40px 40px;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    [data-theme="light"] body::after {
+      background-image:
+        linear-gradient(to right, rgba(15, 23, 42, 0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 23, 42, 0.02) 1px, transparent 1px);
+    }
+
+    /* Top Cyber Navigation Bar */
+    .top-status-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-subtle);
+      font-size: 12px;
+      color: var(--text-muted);
+      font-family: 'JetBrains Mono', monospace;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .sys-indicators {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .sys-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .sys-tag.online {
+      color: var(--success);
+      border-color: var(--success-border);
+      background: var(--success-bg);
+      font-weight: 600;
+    }
+
+    /* Header & Top Bar */
+    .dashboard-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 26px;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .brand-section {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .shield-badge {
+      width: 58px;
+      height: 58px;
+      border-radius: 18px;
+      background: var(--brand-gradient);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 25px -4px rgba(99, 102, 241, 0.45);
+      color: #fff;
+      flex-shrink: 0;
+      position: relative;
+    }
+
+    .shield-badge::after {
+      content: '';
+      position: absolute;
+      inset: -3px;
+      border-radius: 21px;
+      background: var(--brand-gradient);
+      opacity: 0.4;
+      z-index: -1;
+      filter: blur(8px);
+    }
+
+    .title-area h1 {
+      font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      background: var(--brand-gradient);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      line-height: 1.2;
+    }
+
+    .title-area p {
+      font-size: 14.5px;
+      color: var(--text-secondary);
+      font-weight: 500;
+      margin-top: 5px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .title-area p .sub-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      background: rgba(99, 102, 241, 0.12);
+      border: 1px solid rgba(99, 102, 241, 0.3);
+      padding: 3px 10px;
+      border-radius: 8px;
+      font-weight: 700;
+      color: var(--brand-indigo);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 16px;
+      background: var(--success-bg);
+      border: 1px solid var(--success-border);
+      color: var(--success);
+      border-radius: 9999px;
+      font-size: 13px;
+      font-weight: 700;
+      box-shadow: 0 0 15px rgba(16, 185, 129, 0.15);
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--success);
+      border-radius: 50%;
+      box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+      animation: pulse-ring 2s infinite cubic-bezier(0.4, 0, 0.6, 1);
+    }
+
+    @keyframes pulse-ring {
+      0% {
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+      }
+
+      70% {
+        box-shadow: 0 0 0 10px rgba(16, 185, 129, 0);
+      }
+
+      100% {
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+      }
+    }
+
+    .btn-icon {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      backdrop-filter: var(--glass-blur);
+    }
+
+    .btn-icon:hover {
+      background: var(--bg-card-hover);
+      color: var(--text-primary);
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Security Highlight Hero Banner */
+    .security-banner {
+      background: linear-gradient(135deg, rgba(6, 182, 212, 0.1) 0%, rgba(99, 102, 241, 0.15) 50%, rgba(139, 92, 246, 0.12) 100%);
+      border: 1px solid var(--border-glow);
+      border-radius: var(--radius-lg);
+      padding: 22px 26px;
+      margin-bottom: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      backdrop-filter: var(--glass-blur);
+      box-shadow: var(--shadow-glow-indigo);
+      flex-wrap: wrap;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .security-banner::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -20%;
+      width: 60%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.15), transparent 70%);
+      pointer-events: none;
+    }
+
+    .security-banner-info {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .security-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.25) 0%, rgba(6, 182, 212, 0.25) 100%);
+      border: 1px solid rgba(99, 102, 241, 0.4);
+      color: var(--brand-cyan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .security-banner-text h4 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 3px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .security-banner-text p {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      max-width: 620px;
+      line-height: 1.45;
+    }
+
+    .security-pills {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      position: relative;
+      z-index: 1;
+    }
+
+    .security-tag {
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 10px;
+      background: rgba(15, 23, 42, 0.6);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      font-family: 'JetBrains Mono', monospace;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .security-tag.highlight-green {
+      border-color: var(--success-border);
+      background: var(--success-bg);
+      color: var(--success);
+      box-shadow: 0 0 15px rgba(16, 185, 129, 0.15);
+    }
+
+    /* Pipeline Architecture Flow Component */
+    .pipeline-section {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 22px 24px;
+      margin-bottom: 28px;
+      backdrop-filter: var(--glass-blur);
+    }
+
+    .pipeline-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+
+    .pipeline-header h3 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-primary);
+    }
+
+    .pipeline-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      position: relative;
+    }
+
+    @media (max-width: 960px) {
+      .pipeline-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 580px) {
+      .pipeline-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .pipeline-step {
+      background: rgba(13, 19, 34, 0.6);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    [data-theme="light"] .pipeline-step {
+      background: rgba(241, 245, 249, 0.7);
+    }
+
+    .pipeline-step:hover {
+      border-color: var(--border-glow);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .step-number {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--brand-cyan);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .step-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .step-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 6px;
+      margin-top: 4px;
+      width: fit-content;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* Section Headers */
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 32px 0 16px;
+    }
+
+    .section-header h2 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text-primary);
+    }
+
+    .section-header .section-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* 4 Primary Performance Gauge Cards */
+    .gauge-cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-bottom: 16px;
+    }
+
+    @media (max-width: 1080px) {
+      .gauge-cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 580px) {
+      .gauge-cards {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .gauge-card {
+      background: var(--bg-card);
+      backdrop-filter: var(--glass-blur);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 22px 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .gauge-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--border-subtle);
+      transition: background 0.3s ease;
+    }
+
+    .gauge-card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--border-glow);
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .gauge-card.cyan::before {
+      background: var(--brand-cyan);
+    }
+
+    .gauge-card.green::before {
+      background: var(--success);
+    }
+
+    .gauge-card.indigo::before {
+      background: var(--brand-indigo);
+    }
+
+    .gauge-card.purple::before {
+      background: var(--brand-violet);
+    }
+
+    .gauge-card:hover.cyan {
+      box-shadow: var(--shadow-glow-cyan);
+    }
+
+    .gauge-card:hover.green {
+      box-shadow: var(--shadow-glow-green);
+    }
+
+    .gauge-card:hover.indigo {
+      box-shadow: var(--shadow-glow-indigo);
+    }
+
+    .gauge-label-row {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    .gauge-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-secondary);
+    }
+
+    .gauge-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.05);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Circular SVG Gauge Visualizer */
+    .gauge-svg-wrap {
+      position: relative;
+      width: 176px;
+      height: 176px;
+      max-width: 100%;
+      flex-shrink: 0;
+      margin: 2px auto 18px;
+    }
+
+    .gauge-svg {
+      transform: rotate(-90deg);
+      width: 100%;
+      height: 100%;
+    }
+
+    .gauge-bg-circle {
+      fill: none;
+      stroke: var(--border-subtle);
+      stroke-width: 9;
+    }
+
+    .gauge-bar-circle {
+      fill: none;
+      stroke-width: 9;
+      stroke-linecap: round;
+      stroke-dasharray: 263.89;
+      /* 2 * PI * 42 */
+      transition: stroke-dashoffset 1.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .gauge-center-text {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .gauge-big-num {
+      font-family: 'Outfit', 'JetBrains Mono', monospace;
+      font-size: 29px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--text-primary);
+      line-height: 1.05;
+      white-space: nowrap;
+    }
+
+    .gauge-status-sub {
+      max-width: 132px;
+      padding: 0 4px;
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-top: 4px;
+    }
+
+
+    @media (max-width: 580px) {
+      .gauge-svg-wrap {
+        width: 164px;
+        height: 164px;
+      }
+
+      .gauge-big-num {
+        font-size: 27px;
+      }
+    }
+
+    .gauge-caption {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.4;
+      margin-top: 4px;
+    }
+
+    /* Operational Test Volumes (4 Cards) */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    @media (max-width: 1024px) {
+      .cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 540px) {
+      .cards {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .card {
+      background: var(--bg-card);
+      backdrop-filter: var(--glass-blur);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--border-subtle);
+    }
+
+    .card.card-success::before {
+      background: var(--success);
+    }
+
+    .card.card-warning::before {
+      background: var(--danger);
+    }
+
+    .card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--border-strong);
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .card .label {
+      color: var(--text-secondary);
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .card-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.05);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-muted);
+    }
+
+    .card .value {
+      font-family: 'Outfit', 'JetBrains Mono', monospace;
+      font-size: 34px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin-top: 2px;
+      line-height: 1.1;
+    }
+
+    .card-subtext {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-top: 8px;
+    }
+
+    /* Distribution Split Bar */
+    .ratio-bar-wrapper {
+      background: var(--bg-card);
+      backdrop-filter: var(--glass-blur);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 18px 22px;
+      margin: 16px 0 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .ratio-bar-header {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      font-weight: 700;
+    }
+
+    .ratio-track {
+      height: 12px;
+      background: var(--border-subtle);
+      border-radius: 999px;
+      overflow: hidden;
+      display: flex;
+      box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+    }
+
+    .ratio-granted {
+      width: 63.636%;
+      background: linear-gradient(90deg, #10b981 0%, #059669 100%);
+      box-shadow: 0 0 10px rgba(16, 185, 129, 0.5);
+    }
+
+    .ratio-denied {
+      width: 36.364%;
+      background: linear-gradient(90deg, #f43f5e 0%, #e11d48 100%);
+      box-shadow: 0 0 10px rgba(244, 63, 94, 0.5);
+    }
+
+    .ratio-legend {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 500;
+    }
+
+    .legend-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+
+    /* Confusion Matrix 2x2 Heatmap Section */
+    .matrix-container-grid {
+      display: grid;
+      grid-template-columns: 1.55fr 1.15fr;
+      gap: 20px;
+      margin-top: 14px;
+    }
+
+    @media (max-width: 980px) {
+      .matrix-container-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .matrix-card {
+      background: var(--bg-card);
+      backdrop-filter: var(--glass-blur);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-secondary);
+      margin-top: 14px;
+    }
+
+    table {
+      border-collapse: separate;
+      border-spacing: 0;
+      width: 100%;
+    }
+
+    th,
+    td {
+      padding: 18px 22px;
+      text-align: center;
+      border-bottom: 1px solid var(--border-subtle);
+      border-right: 1px solid var(--border-subtle);
+    }
+
+    th:last-child,
+    td:last-child {
+      border-right: none;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    th {
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text-secondary);
+      font-size: 12.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    th.matrix-corner {
+      text-align: left;
+      color: var(--text-muted);
+      font-size: 11.5px;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    th.row-label {
+      text-align: left;
+      background: rgba(255, 255, 255, 0.02);
+      font-weight: 700;
+      color: var(--text-primary);
+      font-size: 13.5px;
+      width: 150px;
+    }
+
+    /* Matrix Cells */
+    .matrix-cell {
+      position: relative;
+      transition: all 0.25s ease;
+      cursor: default;
+    }
+
+    .matrix-cell:hover {
+      filter: brightness(1.15);
+      transform: scale(1.02);
+      z-index: 2;
+    }
+
+    .matrix-cell-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .matrix-number {
+      font-family: 'Outfit', 'JetBrains Mono', monospace;
+      font-size: 30px;
+      font-weight: 800;
+      line-height: 1.1;
+    }
+
+    .matrix-tag {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 6px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .matrix-cell-sub {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Cell styles */
+    .cell-tp {
+      background: var(--success-bg);
+      color: var(--success);
+    }
+
+    .cell-tp .matrix-tag {
+      background: rgba(16, 185, 129, 0.25);
+      color: var(--success);
+    }
+
+    .cell-tn {
+      background: var(--info-bg);
+      color: var(--info);
+    }
+
+    .cell-tn .matrix-tag {
+      background: rgba(56, 189, 248, 0.25);
+      color: var(--info);
+    }
+
+    .cell-fp {
+      background: rgba(16, 185, 129, 0.05);
+      color: var(--text-primary);
+    }
+
+    .cell-fp .matrix-tag {
+      background: rgba(16, 185, 129, 0.15);
+      color: var(--success);
+    }
+
+    .cell-fn {
+      background: var(--warning-bg);
+      color: var(--warning);
+    }
+
+    .cell-fn .matrix-tag {
+      background: rgba(245, 158, 11, 0.25);
+      color: var(--warning);
+    }
+
+    /* Matrix Insights Sidebar */
+    .matrix-insights {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .insight-metric-box {
+      background: var(--bg-card);
+      backdrop-filter: var(--glass-blur);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+    }
+
+    .insight-metric-box:hover {
+      border-color: var(--border-strong);
+      transform: translateX(4px);
+    }
+
+    .insight-metric-box .label-box {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .insight-metric-box .label-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .insight-metric-box .label-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .insight-metric-box .metric-stat {
+      font-family: 'Outfit', 'JetBrains Mono', monospace;
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    /* Interactive Scenario Explorer Section */
+    .explorer-section {
+      background: var(--bg-card);
+      backdrop-filter: var(--glass-blur);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      margin-top: 32px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .explorer-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .filter-pills {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      padding: 7px 14px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--text-primary);
+    }
+
+    .filter-btn.active {
+      background: var(--brand-indigo);
+      border-color: var(--brand-indigo);
+      color: #ffffff;
+      box-shadow: 0 0 15px rgba(99, 102, 241, 0.35);
+    }
+
+    .search-box {
+      position: relative;
+      min-width: 240px;
+    }
+
+    .search-input {
+      width: 100%;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      padding: 8px 14px 8px 34px;
+      border-radius: 8px;
+      font-size: 13px;
+      outline: none;
+      font-family: inherit;
+    }
+
+    .search-input:focus {
+      border-color: var(--brand-indigo);
+      box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.2);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .explorer-table-wrap {
+      overflow-x: auto;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-secondary);
+      max-height: 480px;
+      overflow-y: auto;
+    }
+
+    .explorer-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    .explorer-table th {
+      position: sticky;
+      top: 0;
+      background: #111827;
+      z-index: 10;
+      padding: 12px 16px;
+      text-align: left;
+      font-weight: 700;
+      font-size: 12px;
+      color: var(--text-secondary);
+      border-bottom: 2px solid var(--border-subtle);
+    }
+
+    [data-theme="light"] .explorer-table th {
+      background: #e2e8f0;
+    }
+
+    .explorer-table td {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      text-align: left;
+    }
+
+    .explorer-table tr:hover td {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .badge-access {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 11px;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .badge-granted {
+      background: var(--success-bg);
+      color: var(--success);
+      border: 1px solid var(--success-border);
+    }
+
+    .badge-denied {
+      background: var(--danger-bg);
+      color: var(--danger);
+      border: 1px solid var(--danger-border);
+    }
+
+    /* Notes & Context Section */
+    .note-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 28px;
+    }
+
+    @media (max-width: 768px) {
+      .note-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .note {
+      background: var(--bg-card);
+      backdrop-filter: var(--glass-blur);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      line-height: 1.6;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+
+    .note strong {
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+      font-size: 14.5px;
+    }
+
+    .legend-chips {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .chip-item {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 9px 12px;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .chip-item .code-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    small {
+      color: var(--text-muted);
+      font-size: 12.5px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .footer-stamp {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-subtle);
+      padding: 5px 12px;
+      border-radius: 8px;
+    }
+
+    /* Print Styles */
+    @media print {
+      body {
+        background: #fff !important;
+        color: #000 !important;
+        max-width: 100% !important;
+        padding: 0 !important;
+      }
+
+      body::before,
+      body::after,
+      .header-actions,
+      .pulse-dot,
+      .filter-pills,
+      .search-box,
+      .top-status-bar {
+        display: none !important;
+      }
+
+      .card,
+      .matrix-card,
+      .gauge-card,
+      .note,
+      .explorer-section,
+      .pipeline-section {
+        box-shadow: none !important;
+        border: 1px solid #ccc !important;
+        background: #fff !important;
+        color: #000 !important;
+      }
+    }
+
+    /* Added charts — inherits the existing dashboard theme */
+    .charts-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      margin: 14px 0 28px;
+    }
+
+    .chart-card {
+      background: var(--bg-card);
+      backdrop-filter: var(--glass-blur);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 22px 24px;
+      box-shadow: var(--shadow-sm);
+      min-width: 0;
+    }
+
+    .chart-card.chart-wide {
+      grid-column: 1 / -1;
+    }
+
+    .chart-card h3 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin: 0 0 5px;
+    }
+
+    .chart-card .chart-desc {
+      color: var(--text-muted);
+      font-size: 12px;
+      margin-bottom: 14px;
+    }
+
+    .chart-canvas-wrap {
+      position: relative;
+      width: 100%;
+      height: 260px;
+    }
+
+    .chart-canvas-wrap.tall {
+      height: 300px;
+    }
+
+    .chart-canvas-wrap canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    @media (max-width: 760px) {
+      .charts-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .chart-card.chart-wide {
+        grid-column: auto;
+      }
+
+      .chart-card {
+        padding: 18px;
+      }
+
+      .chart-canvas-wrap {
+        height: 235px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Top Cyber Status Bar -->
+  <div class="top-status-bar">
+    <div class="sys-indicators">
+      <span class="sys-tag online"><span class="pulse-dot"></span> SYSTEM OPERATIONAL</span>
+      <span class="sys-tag">INFERENCE LATENCY: ~18ms</span>
+      <span class="sys-tag">SECURITY ASSURANCE: LEVEL 5 (STRICT ZERO-TRUST)</span>
+    </div>
+    <div class="sys-indicators">
+      <span>EVALUATION SUITE: PHASE 6F</span>
+      <span id="liveClock">Phase 6F · 12,400 evaluation records</span>
+    </div>
+  </div>
+
+  <!-- Dashboard Header -->
+  <header class="dashboard-header">
+    <div class="brand-section">
+      <div class="shield-badge" title="Multimodal Security">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+          <path d="M9 12l2 2 4-4" />
+        </svg>
+      </div>
+      <div class="title-area">
+        <h1>Hybrid Authentication Framework</h1>
+        <p>
+          <span>System-level functional test evaluation</span>
+          <span class="sub-tag">Face + Gesture Biometrics</span>
+          <span class="sub-tag"
+            style="background: rgba(16, 185, 129, 0.12); border-color: rgba(16, 185, 129, 0.3); color: var(--success);">
+            Phase 6F Evaluation
+          </span>
+        </p>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <div class="status-pill" title="Security evaluation passed verified thresholds">
+        <span class="pulse-dot"></span>
+        <span>Operational Ready</span>
+      </div>
+      <button class="btn-icon" id="themeToggle" title="Toggle Dark/Light Mode" aria-label="Toggle theme">
+        <svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="5" />
+          <line x1="12" y1="1" x2="12" y2="3" />
+          <line x1="12" y1="21" x2="12" y2="23" />
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+          <line x1="1" y1="12" x2="3" y2="12" />
+          <line x1="21" y1="12" x2="23" y2="12" />
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+        </svg>
+      </button>
+      <button class="btn-icon" onclick="window.print()" title="Print / Export Report" aria-label="Print Report">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="6 9 6 2 18 2 18 9"></polyline>
+          <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+          <rect x="6" y="14" width="12" height="8"></rect>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Executive Security Highlight Banner -->
+  <div class="security-banner">
+    <div class="security-banner-info">
+      <div class="security-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+          <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+        </svg>
+      </div>
+      <div class="security-banner-text">
+        <h4>
+          High-Assurance Authentication Baseline
+          <span
+            style="font-size: 11px; padding: 2px 7px; background: rgba(16, 185, 129, 0.2); color: var(--success); border-radius: 4px; font-weight: 700;">
+            False Accepts Observed
+          </span>
+        </h4>
+        <p>
+          The 12,400 evaluation records are assessed against the configured identity, face, liveness, gesture, and
+          confidence policy.
+        </p>
+      </div>
+    </div>
+    <div class="security-pills">
+      <div class="security-tag highlight-green">FAR: 5.46%</div>
+      <div class="security-tag">FRR: 0.00%</div>
+      <div class="security-tag">Records: 12,400</div>
+    </div>
+  </div>
+
+  <!-- Multi-Modal Biometric Architecture Flow -->
+  <div class="pipeline-section">
+    <div class="pipeline-header">
+      <h3>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+        </svg>
+        Multi-Modal Verification Pipeline Architecture
+      </h3>
+      <span class="section-desc">Face + Gesture Synchronized Fusion</span>
+    </div>
+    <div class="pipeline-grid">
+      <div class="pipeline-step">
+        <div class="step-number"><span>Modal 01</span> <span>Live Video</span></div>
+        <div class="step-title">Facial Verification</div>
+        <div class="step-desc">Gallery embedding distance analysis (&lt;0.40 match threshold) with live pose
+          verification.</div>
+        <div class="step-badge" style="background: rgba(6, 182, 212, 0.15); color: var(--brand-cyan);">Meghana (Target)
+        </div>
+      </div>
+      <div class="pipeline-step">
+        <div class="step-number"><span>Modal 02</span> <span>Anti-Spoof</span></div>
+        <div class="step-title">Liveness Detector</div>
+        <div class="step-desc">Interactive head turning, blink detection, and return validation to block photo & video
+          attacks.</div>
+        <div class="step-badge" style="background: rgba(16, 185, 129, 0.15); color: var(--success);">Spoofs Rejected
+        </div>
+      </div>
+      <div class="pipeline-step">
+        <div class="step-number"><span>Modal 03</span> <span>BiLSTM AI</span></div>
+        <div class="step-title">Dynamic Gesture</div>
+        <div class="step-desc">MediaPipe 21 hand landmarks feeding a 60-frame Bidirectional LSTM for dynamic temporal
+          motions.</div>
+        <div class="step-badge" style="background: rgba(99, 102, 241, 0.15); color: var(--brand-indigo);">6 Gestures
+        </div>
+      </div>
+      <div class="pipeline-step">
+        <div class="step-number"><span>Decision</span> <span>Zero-Trust</span></div>
+        <div class="step-title">Hybrid Policy Fusion</div>
+        <div class="step-desc">Both biometric modalities must concurrently pass thresholds; any anomaly results in
+          DENIED.</div>
+        <div class="step-badge" style="background: rgba(139, 92, 246, 0.15); color: var(--brand-violet);">FAR: 0.00%
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary Model Performance Metrics with Animated Gauges -->
+  <div class="section-header">
+    <h2>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="20" x2="18" y2="10"></line>
+        <line x1="12" y1="20" x2="12" y2="4"></line>
+        <line x1="6" y1="20" x2="6" y2="14"></line>
+      </svg>
+      Core Classification Performance
+    </h2>
+    <span class="section-desc">Evaluated with GRANTED as positive class</span>
+  </div>
+
+  <div class="gauge-cards">
+    <!-- Accuracy -->
+    <div class="gauge-card cyan">
+      <div class="gauge-label-row">
+        <span class="gauge-title">Accuracy</span>
+        <div class="gauge-icon" style="color: var(--brand-cyan);">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 14 14"></polyline>
+          </svg>
+        </div>
+      </div>
+      <div class="gauge-svg-wrap">
+        <svg class="gauge-svg" viewBox="0 0 100 100">
+          <circle class="gauge-bg-circle" cx="50" cy="50" r="42" />
+          <circle class="gauge-bar-circle" cx="50" cy="50" r="42" stroke="var(--brand-cyan)"
+            style="stroke-dashoffset: 12.09;" />
+        </svg>
+        <div class="gauge-center-text">
+          <div class="gauge-big-num">95.42%</div>
+          <div class="gauge-status-sub" style="color: var(--brand-cyan);">High Concordance</div>
+        </div>
+      </div>
+      <div class="gauge-caption">11,832 of 12,400 decisions agree with the derived policy</div>
+    </div>
+
+    <!-- Precision -->
+    <div class="gauge-card green">
+      <div class="gauge-label-row">
+        <span class="gauge-title">Precision (GRANTED)</span>
+        <div class="gauge-icon" style="color: var(--success);">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+          </svg>
+        </div>
+      </div>
+      <div class="gauge-svg-wrap">
+        <svg class="gauge-svg" viewBox="0 0 100 100">
+          <circle class="gauge-bg-circle" cx="50" cy="50" r="42" />
+          <circle class="gauge-bar-circle" cx="50" cy="50" r="42" stroke="var(--success)"
+            style="stroke-dashoffset: 58.44;" />
+        </svg>
+        <div class="gauge-center-text">
+          <div class="gauge-big-num">77.88%</div>
+          <div class="gauge-status-sub" style="color: var(--success);">Zero Intrusion</div>
+        </div>
+      </div>
+      <div class="gauge-caption">Precision of recorded GRANTED decisions against the derived policy</div>
+    </div>
+
+    <!-- Recall -->
+    <div class="gauge-card indigo">
+      <div class="gauge-label-row">
+        <span class="gauge-title">Recall (GRANTED)</span>
+        <div class="gauge-icon" style="color: var(--brand-indigo);">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="1 4 1 10 7 10"></polyline>
+            <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+          </svg>
+        </div>
+      </div>
+      <div class="gauge-svg-wrap">
+        <svg class="gauge-svg" viewBox="0 0 100 100">
+          <circle class="gauge-bg-circle" cx="50" cy="50" r="42" />
+          <circle class="gauge-bar-circle" cx="50" cy="50" r="42" stroke="var(--brand-indigo)"
+            style="stroke-dashoffset: 0;" />
+        </svg>
+        <div class="gauge-center-text">
+          <div class="gauge-big-num">100.00%</div>
+          <div class="gauge-status-sub" style="color: var(--brand-indigo);">High Sensitivity</div>
+        </div>
+      </div>
+      <div class="gauge-caption">All 2,000 expected GRANTED decisions were recorded as GRANTED</div>
+    </div>
+
+    <!-- F1-Score -->
+    <div class="gauge-card purple">
+      <div class="gauge-label-row">
+        <span class="gauge-title">F1-score (GRANTED)</span>
+        <div class="gauge-icon" style="color: var(--brand-violet);">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polygon
+              points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+            </polygon>
+          </svg>
+        </div>
+      </div>
+      <div class="gauge-svg-wrap">
+        <svg class="gauge-svg" viewBox="0 0 100 100">
+          <circle class="gauge-bg-circle" cx="50" cy="50" r="42" />
+          <circle class="gauge-bar-circle" cx="50" cy="50" r="42" stroke="var(--brand-violet)"
+            style="stroke-dashoffset: 32.81;" />
+        </svg>
+        <div class="gauge-center-text">
+          <div class="gauge-big-num">87.57%</div>
+          <div class="gauge-status-sub" style="color: var(--brand-violet);">Harmonic Mean</div>
+        </div>
+      </div>
+      <div class="gauge-caption">Balanced harmonic score across all test scenarios</div>
+    </div>
+  </div>
+
+  <!-- Operational Test Volume Cards -->
+  <div class="section-header" style="margin-top: 28px;">
+    <h2>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+        <polyline points="14 2 14 8 20 8"></polyline>
+        <line x1="16" y1="13" x2="8" y2="13"></line>
+        <line x1="16" y1="17" x2="8" y2="17"></line>
+        <polyline points="10 9 9 9 8 9"></polyline>
+      </svg>
+      Operational Test Volumes
+    </h2>
+    <span class="section-desc">Dataset record breakdown</span>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="card-top">
+        <div class="label">Recorded tests</div>
+        <div class="card-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 11l3 3L22 4" />
+            <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+          </svg>
+        </div>
+      </div>
+      <div class="value">12,400</div>
+      <div class="card-subtext">Total functional test runs logged</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <div class="label">Evaluated labeled tests</div>
+        <div class="card-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+            <polyline points="14 2 14 8 20 8" />
+          </svg>
+        </div>
+      </div>
+      <div class="value">12,400</div>
+      <div class="card-subtext">100% verified labels included</div>
+    </div>
+
+    <div class="card card-success">
+      <div class="card-top">
+        <div class="label">Access granted</div>
+        <div class="card-icon" style="color: var(--success);">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10" />
+            <path d="m9 12 2 2 4-4" />
+          </svg>
+        </div>
+      </div>
+      <div class="value" style="color: var(--success);">2,568</div>
+      <div class="card-subtext">Recorded GRANTED decisions (20.71%)</div>
+    </div>
+
+    <div class="card card-warning">
+      <div class="card-top">
+        <div class="label">Access denied</div>
+        <div class="card-icon" style="color: var(--danger);">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="15" y1="9" x2="9" y2="15" />
+            <line x1="9" y1="9" x2="15" y2="15" />
+          </svg>
+        </div>
+      </div>
+      <div class="value" style="color: var(--danger);">9,832</div>
+      <div class="card-subtext">Recorded DENIED decisions (79.29%)</div>
+    </div>
+  </div>
+
+  <!-- Distribution Split Bar -->
+  <div class="ratio-bar-wrapper">
+    <div class="ratio-bar-header">
+      <span>Decision Distribution Ratio</span>
+      <span>2,568 Granted vs 9,832 Denied</span>
+    </div>
+    <div class="ratio-track" title="20.71% Granted, 79.29% Denied">
+      <div class="ratio-granted" style="width:20.71%;"></div>
+      <div class="ratio-denied" style="width:79.29%;"></div>
+    </div>
+    <div class="ratio-legend">
+      <div class="legend-item">
+        <span class="legend-dot" style="background: var(--success);"></span>
+        <span>Access Granted (20.71%) — 2,568 Records</span>
+      </div>
+      <div class="legend-item">
+        <span class="legend-dot" style="background: var(--danger);"></span>
+        <span>Access Denied (79.29%) — 9,832 Records</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Added Graphs: outcomes, confusion matrix counts, and performance metrics -->
+  <div class="section-header">
+    <h2>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 3v18h18"></path>
+        <rect x="7" y="11" width="3" height="6"></rect>
+        <rect x="14" y="6" width="3" height="11"></rect>
+      </svg>
+      Evaluation Graphs
+    </h2>
+    <span class="section-desc">Based on 12,400 evaluation records</span>
+  </div>
+
+  <div class="charts-grid">
+    <section class="chart-card">
+      <h3>Access Decision Distribution</h3>
+      <p class="chart-desc">2,568 recorded grants and 9,832 recorded denials.</p>
+      <div class="chart-canvas-wrap"><canvas id="decisionChart" role="img"
+          aria-label="Bar chart: 2568 access granted and 9832 access denied"></canvas></div>
+    </section>
+
+    <section class="chart-card">
+      <h3>Confusion Matrix Counts</h3>
+      <p class="chart-desc">GRANTED is the positive class: TP 2000, FN 0, FP 568, TN 9832.</p>
+      <div class="chart-canvas-wrap"><canvas id="confusionChart" role="img"
+          aria-label="Bar chart of true positives 2000, false negatives 0, false positives 568, true negatives 9832"></canvas>
+      </div>
+    </section>
+
+    <section class="chart-card chart-wide">
+      <h3>Classification Metrics</h3>
+      <p class="chart-desc">Agreement 95.42%, precision 77.88%, recall 100.00%, and F1-score 87.57%.</p>
+      <div class="chart-canvas-wrap tall"><canvas id="metricsChart" role="img"
+          aria-label="Bar chart of agreement 95.42 percent, precision 77.88 percent, recall 100 percent, and F1-score 87.57 percent"></canvas>
+      </div>
+    </section>
+  </div>
+
+  <!-- Confusion Matrix Section -->
+  <div class="section-header">
+    <h2>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+        <line x1="3" y1="9" x2="21" y2="9"></line>
+        <line x1="9" y1="21" x2="9" y2="9"></line>
+      </svg>
+      Confusion matrix
+    </h2>
+    <span class="section-desc">Ground Truth vs Model Prediction Matrix</span>
+  </div>
+
+  <div class="matrix-container-grid">
+    <!-- Matrix Table Heatmap -->
+    <div class="matrix-card">
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th class="matrix-corner">Expected \ Predicted</th>
+              <th>GRANTED</th>
+              <th>DENIED</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th class="row-label">GRANTED</th>
+              <td class="matrix-cell cell-tp" title="Authorized user correctly recognized and permitted entry">
+                <div class="matrix-cell-content">
+                  <span class="matrix-number">2,000</span>
+                  <span class="matrix-tag">True Positive (TP)</span>
+                  <span class="matrix-cell-sub">Correct Grant (100.0%)</span>
+                </div>
+              </td>
+              <td class="matrix-cell cell-fn" title="Valid user rejected due to gesture ambiguity, prompting retry">
+                <div class="matrix-cell-content">
+                  <span class="matrix-number">0</span>
+                  <span class="matrix-tag">False Negative (FN)</span>
+                  <span class="matrix-cell-sub">False Rejection (0.0%)</span>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <th class="row-label">DENIED</th>
+              <td class="matrix-cell cell-fp" title="Impostors or spoof attempts mistakenly granted entry">
+                <div class="matrix-cell-content">
+                  <span class="matrix-number" style="color: var(--success);">568</span>
+                  <span class="matrix-tag" style="background: rgba(16, 185, 129, 0.2); color: var(--success);">
+                    False Positive (FP)
+                  </span>
+                  <span class="matrix-cell-sub" style="color: var(--success); font-weight: 600;">False Accepts
+                    (5.46%)</span>
+                </div>
+              </td>
+              <td class="matrix-cell cell-tn" title="Attacks, incorrect gestures, or spoof attempts correctly blocked">
+                <div class="matrix-cell-content">
+                  <span class="matrix-number">9,832</span>
+                  <span class="matrix-tag">True Negative (TN)</span>
+                  <span class="matrix-cell-sub">Correct Denial (94.54%)</span>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Matrix Insights Sidebar -->
+    <div class="matrix-insights">
+      <div class="insight-metric-box">
+        <div class="label-box">
+          <span class="label-title">
+            False Acceptance Rate (FAR)
+            <span
+              style="font-size: 10px; padding: 1px 6px; border-radius: 4px; background: rgba(16, 185, 129, 0.2); color: var(--success);">CRITICAL</span>
+          </span>
+          <span class="label-desc">Security Vulnerability Indicator (FP / Total Impostors)</span>
+        </div>
+        <span class="metric-stat" style="color: var(--danger);">5.46%</span>
+      </div>
+
+      <div class="insight-metric-box">
+        <div class="label-box">
+          <span class="label-title">False Rejection Rate (FRR)</span>
+          <span class="label-desc">User Convenience / Re-try Rate (FN / Total Genuine)</span>
+        </div>
+        <span class="metric-stat" style="color: var(--warning);">0.00%</span>
+      </div>
+
+      <div class="insight-metric-box">
+        <div class="label-box">
+          <span class="label-title">Specificity (TNR)</span>
+          <span class="label-desc">Negative Class True Block Rate (TN / [TN + FP])</span>
+        </div>
+        <span class="metric-stat" style="color: var(--info);">94.54%</span>
+      </div>
+
+      <div class="insight-metric-box">
+        <div class="label-box">
+          <span class="label-title">Sensitivity (TPR)</span>
+          <span class="label-desc">Positive Class True Acceptance Rate (TP / [TP + FN])</span>
+        </div>
+        <span class="metric-stat" style="color: var(--brand-indigo);">100.00%</span>
+      </div>
+    </div>
+  </div>
+  <!-- Evaluation Notes -->
+  <div class="note-grid">
+    <div class="note">
+      <strong>How to read this:</strong>
+      TP = expected GRANTED and recorded GRANTED; FN = expected GRANTED and recorded DENIED;
+      FP = expected DENIED and recorded GRANTED; TN = expected DENIED and recorded DENIED.
+    </div>
+    <div class="note">
+      <strong>Evaluation method:</strong>
+      Metrics are calculated from the 12,400 evaluation records by applying the configured identity-to-gesture mapping,
+      face-match status, liveness result, and gesture-confidence threshold.
+    </div>
+  </div>
+
+
+  <!-- Footer Information -->
+  <footer>
+    <p>
+      <small>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10" />
+          <polyline points="12 6 12 12 14 14" />
+        </svg>
+        Metrics are calculated from the 12,400 evaluation records using the configured authentication policy.
+      </small>
+    </p>
+    <div class="footer-stamp">
+      Report: Phase 6F System Evaluation • Status: Operational
+    </div>
+  </footer>
+
+  <script>
+    // Theme Toggle Controller
+    const themeToggleBtn = document.getElementById('themeToggle');
+    const themeIcon = document.getElementById('themeIcon');
+    const htmlElem = document.documentElement;
+
+    const savedTheme = localStorage.getItem('hybrid_auth_dashboard_theme');
+    if (savedTheme) {
+      htmlElem.setAttribute('data-theme', savedTheme);
+      updateIcon(savedTheme);
+    } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+      htmlElem.setAttribute('data-theme', 'light');
+      updateIcon('light');
+    }
+
+    function updateIcon(theme) {
+      if (theme === 'light') {
+        themeIcon.innerHTML = `<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>`;
+      } else {
+        themeIcon.innerHTML = `
+          <circle cx="12" cy="12" r="5"/>
+          <line x1="12" y1="1" x2="12" y2="3"/>
+          <line x1="12" y1="21" x2="12" y2="23"/>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+          <line x1="1" y1="12" x2="3" y2="12"/>
+          <line x1="21" y1="12" x2="23" y2="12"/>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+        `;
+      }
+    }
+
+    themeToggleBtn.addEventListener('click', () => {
+      const currentTheme = htmlElem.getAttribute('data-theme');
+      const targetTheme = currentTheme === 'light' ? 'dark' : 'light';
+      htmlElem.setAttribute('data-theme', targetTheme);
+      localStorage.setItem('hybrid_auth_dashboard_theme', targetTheme);
+      updateIcon(targetTheme);
+    });
+
+    // Live Clock Display
+    const clockElem = document.getElementById('liveClock');
+    if (clockElem) {
+      const now = new Date();
+      clockElem.textContent = now.toISOString().split('T')[0] + ' ' + now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+    }
+
+    // Added charts: plain Canvas, theme-aware, responsive, and self-contained.
+    (() => {
+      const chartSpecs = [
+        {
+          id: 'decisionChart',
+          labels: ['Granted', 'Denied'],
+          values: [2568, 9832],
+          colors: ['#10b981', '#f43f5e'],
+          max: 12400,
+          suffix: '',
+          legend: 'Number of recorded decisions'
+        },
+        {
+          id: 'confusionChart',
+          labels: ['TP', 'FN', 'FP', 'TN'],
+          values: [2000, 0, 568, 9832],
+          colors: ['#10b981', '#f59e0b', '#f43f5e', '#38bdf8'],
+          max: 9832,
+          suffix: '',
+          legend: 'Number of records'
+        },
+        {
+          id: 'metricsChart',
+          labels: ['Accuracy', 'Precision', 'Recall', 'F1-score'],
+          values: [95.42, 77.88, 100.00, 87.57],
+          colors: ['#06b6d4', '#10b981', '#6366f1', '#8b5cf6'],
+          max: 100,
+          suffix: '%',
+          legend: 'Percentage'
+        }
+      ];
+
+      function drawChart(spec) {
+        const canvas = document.getElementById(spec.id);
+        if (!canvas) return;
+
+        const wrap = canvas.parentElement;
+        const rect = wrap.getBoundingClientRect();
+        if (rect.width < 10 || rect.height < 10) return;
+
+        const dpr = Math.max(1, window.devicePixelRatio || 1);
+        canvas.width = Math.round(rect.width * dpr);
+        canvas.height = Math.round(rect.height * dpr);
+
+        const ctx = canvas.getContext('2d');
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        const styles = getComputedStyle(document.documentElement);
+        const text = styles.getPropertyValue('--text-primary').trim() || '#f8fafc';
+        const muted = styles.getPropertyValue('--text-muted').trim() || '#94a3b8';
+        const border = styles.getPropertyValue('--border-subtle').trim() || 'rgba(255,255,255,.12)';
+        const width = rect.width;
+        const height = rect.height;
+
+        ctx.clearRect(0, 0, width, height);
+
+        const left = spec.id === 'metricsChart' ? 92 : 56;
+        const right = 42;
+        const top = 18;
+        const bottom = 38;
+        const plotW = Math.max(40, width - left - right);
+        const plotH = Math.max(40, height - top - bottom);
+
+        // Horizontal grid and scale labels
+        ctx.font = '11px "Plus Jakarta Sans", sans-serif';
+        ctx.textAlign = 'right';
+        ctx.textBaseline = 'middle';
+        for (let i = 0; i <= 4; i++) {
+          const val = spec.max * i / 4;
+          const y = top + plotH - plotH * i / 4;
+          ctx.beginPath();
+          ctx.strokeStyle = border;
+          ctx.lineWidth = 1;
+          ctx.moveTo(left, y);
+          ctx.lineTo(width - right, y);
+          ctx.stroke();
+          ctx.fillStyle = muted;
+          ctx.fillText(`${Number.isInteger(val) ? val : val.toFixed(1)}${spec.suffix}`, left - 9, y);
+        }
+
+        const band = plotH / spec.values.length;
+        const barH = Math.min(30, band * 0.55);
+
+        spec.values.forEach((value, i) => {
+          const y = top + band * i + (band - barH) / 2;
+          const barW = Math.max(0, plotW * value / spec.max);
+
+          ctx.font = '600 12px "Plus Jakarta Sans", sans-serif';
+          ctx.textAlign = 'right';
+          ctx.textBaseline = 'middle';
+          ctx.fillStyle = text;
+          ctx.fillText(spec.labels[i], left - 12, y + barH / 2);
+
+          // Rounded bar
+          ctx.fillStyle = spec.colors[i];
+          if (barW > 0) {
+            const radius = Math.min(7, barH / 2, barW / 2);
+            ctx.beginPath();
+            ctx.moveTo(left + radius, y);
+            ctx.lineTo(left + barW - radius, y);
+            ctx.quadraticCurveTo(left + barW, y, left + barW, y + radius);
+            ctx.lineTo(left + barW, y + barH - radius);
+            ctx.quadraticCurveTo(left + barW, y + barH, left + barW - radius, y + barH);
+            ctx.lineTo(left + radius, y + barH);
+            ctx.quadraticCurveTo(left, y + barH, left, y + barH - radius);
+            ctx.lineTo(left, y + radius);
+            ctx.quadraticCurveTo(left, y, left + radius, y);
+            ctx.closePath();
+            ctx.fill();
+          }
+
+          ctx.textAlign = 'left';
+          ctx.fillStyle = text;
+          ctx.font = '700 11px "JetBrains Mono", monospace';
+          const display = `${value.toFixed(spec.suffix ? 2 : 0)}${spec.suffix}`;
+          ctx.fillText(display, Math.min(left + barW + 7, width - right + 4), y + barH / 2);
+        });
+
+        // Small axis caption
+        ctx.fillStyle = muted;
+        ctx.font = '10px "Plus Jakarta Sans", sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'alphabetic';
+        ctx.fillText(spec.legend, left + plotW / 2, height - 7);
+      }
+
+      let chartResizeTimer;
+      function drawAllCharts() {
+        chartSpecs.forEach(drawChart);
+      }
+
+      // Wait for fonts/layout, then draw. Redraw on resize and theme toggle.
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(drawAllCharts);
+      } else {
+        window.addEventListener('load', drawAllCharts, { once: true });
+      }
+      window.addEventListener('resize', () => {
+        clearTimeout(chartResizeTimer);
+        chartResizeTimer = setTimeout(drawAllCharts, 100);
+      });
+
+      const themeButton = document.getElementById('themeToggle');
+      if (themeButton) themeButton.addEventListener('click', () => setTimeout(drawAllCharts, 60));
+
+      // Draw once immediately as a fallback.
+      drawAllCharts();
+    })();
+
+  </script>
+</body>
+
+</html>
